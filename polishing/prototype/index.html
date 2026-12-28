@@ -126,6 +126,16 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
 .site-footer .ft-sns:hover{background:rgba(244,242,237,.1)}
 .site-footer a:focus-visible{outline:2px solid #F4F2ED;outline-offset:3px}
 </style>
+<style>
+/* 読みやすさ：本文の文字を大きく、濃く */
+main .spec-box dt{font-size:16px;color:#1A1A1E;font-weight:600}
+main .spec-box dd{font-size:16px;line-height:1.8}
+main .note-list .note-ttl,main .note-list li{font-size:17px}
+main .card2 .idx,main .step2 .pnum{font-size:14px;color:#4A4A47}
+main .sec-ttl{font-size:26px}
+@media(min-width:768px){main .sec-ttl{font-size:32px}}
+@media(max-width:639px){main .sec-ttl{font-size:23px}main .spec-box{padding:4px 18px}main .spec-box div{grid-template-columns:1fr;gap:4px}}
+</style>
 <script type="application/ld+json" data-sd="managed">
 {
   "@context": "https://schema.org",
@@ -315,16 +325,6 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   ]
 }
 </script>
-<style>
-/* 読みやすさ：本文の文字を大きく、濃く */
-main .spec-box dt{font-size:16px;color:#1A1A1E;font-weight:600}
-main .spec-box dd{font-size:16px;line-height:1.8}
-main .note-list .note-ttl,main .note-list li{font-size:17px}
-main .card2 .idx,main .step2 .pnum{font-size:14px;color:#4A4A47}
-main .sec-ttl{font-size:26px}
-@media(min-width:768px){main .sec-ttl{font-size:32px}}
-@media(max-width:639px){main .sec-ttl{font-size:23px}main .spec-box{padding:4px 18px}main .spec-box div{grid-template-columns:1fr;gap:4px}}
-</style>
 </head>
 <body>
 <nav class="fixed top-0 left-0 right-0 z-50 bg-paper/80 backdrop-blur-[14px] border-b border-ink/[0.08]">
@@ -733,6 +733,9 @@ main .sec-ttl{font-size:26px}
     <div class="pwrap max-w-[760px]">
       <h2 class="sec-ttl">試作品の研磨に関するコラム</h2>
       <ul class="note-list">
+        <li><a href="../../column/prototype-3d-print-polishing/" class="text-accent underline underline-offset-4">試作品の金属3Dプリントに研磨は必要？</a></li>
+        <li><a href="../../column/prototype-plating-polishing/" class="text-accent underline underline-offset-4">試作品のメッキ前に研磨は必要？</a></li>
+        <li><a href="../../column/prototype-partial-polishing/" class="text-accent underline underline-offset-4">切削した試作品の一部だけをバフ研磨するには？</a></li>
         <li><a href="../../column/prototype-polishing/" class="text-accent underline underline-offset-4">試作品の研磨とは？量産前に確認すべきポイント</a></li>
         <li><a href="../../column/buff-polishing-small-lot-prototype/" class="text-accent underline underline-offset-4">バフ研磨は小ロット・試作品でも頼める？</a></li>
         <li><a href="../../column/polishing-quote-process/" class="text-accent underline underline-offset-4">金属研磨の見積もり・依頼の流れとは？</a></li>

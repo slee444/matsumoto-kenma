@@ -30,27 +30,21 @@ if len(articles) < 3:
 
 newest_three = articles[:3]
 
-cards = []
+items = []
 for slug, date_category, title in newest_three:
-    cards.append(
-        '      <a href="column/{slug}/" class="group border-t-2 border-ink/15 pt-4 hover:border-accent transition-colors">\n'
-        '        <div class="font-mono text-[10px] tracking-[.16em] text-muted mb-2">{date_category}</div>\n'
-        '        <p class="font-serif text-[14px] font-medium leading-[1.6] group-hover:text-accent transition-colors">{title}</p>\n'
-        '      </a>'.format(slug=slug, date_category=date_category, title=title)
-    )
-new_grid_inner = "\n".join(cards)
+    date = date_category.split('　')[0].strip()
+    items.append(f'          <li><a href="column/{slug}/"><time>{date}</time><span>{title}</span></a></li>')
+new_list = "\n".join(items)
 
 top_html = TOP_INDEX.read_text(encoding="utf-8")
 
 section_re = re.compile(
-    r'(<div class="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-6">\n)'
-    r'(.*?)'
-    r'(\n    </div>\n  </div>\n</section>\n\n<!-- ===== FAQ ===== -->)',
+    r'(<div id="column-preview">.*?<ul class="news-v2">\n)(.*?)(\n\s*</ul>)',
     re.DOTALL
 )
 
 new_top_html, n = section_re.subn(
-    lambda m: m.group(1) + new_grid_inner + m.group(3), top_html
+    lambda m: m.group(1) + new_list + m.group(3), top_html
 )
 if n != 1:
     raise SystemExit(f"expected 1 replacement in index.html, got {n}")
