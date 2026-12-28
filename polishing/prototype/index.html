@@ -315,6 +315,16 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   ]
 }
 </script>
+<style>
+/* 読みやすさ：本文の文字を大きく、濃く */
+main .spec-box dt{font-size:16px;color:#1A1A1E;font-weight:600}
+main .spec-box dd{font-size:16px;line-height:1.8}
+main .note-list .note-ttl,main .note-list li{font-size:17px}
+main .card2 .idx,main .step2 .pnum{font-size:14px;color:#4A4A47}
+main .sec-ttl{font-size:26px}
+@media(min-width:768px){main .sec-ttl{font-size:32px}}
+@media(max-width:639px){main .sec-ttl{font-size:23px}main .spec-box{padding:4px 18px}main .spec-box div{grid-template-columns:1fr;gap:4px}}
+</style>
 </head>
 <body>
 <nav class="fixed top-0 left-0 right-0 z-50 bg-paper/80 backdrop-blur-[14px] border-b border-ink/[0.08]">
@@ -537,18 +547,18 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   <section class="hero-wrap py-14 md:py-20 bg-navy text-paper">
     <div class="wm" aria-hidden="true">1</div>
     <div class="pwrap relative">
-      <p class="font-mono text-[11px] tracking-[.2em] text-muted-ink mb-6">
+      <p class="font-mono text-[13px] tracking-[.2em] text-muted-ink mb-6">
         <a href="../../" class="hover:text-paper transition-colors">ホーム</a>
         <span class="mx-2 opacity-40">/</span>
         <a href="../" class="hover:text-paper transition-colors">金属研磨技術</a>
         <span class="mx-2 opacity-40">/</span>試作品の研磨
       </p>
-      <div class="font-mono text-[11px] tracking-[.18em] text-paper/70 mb-2">法人のお客さま向け</div>
+      <div class="font-mono text-[13px] tracking-[.18em] text-paper/90 mb-2">法人のお客さま向け</div>
       <h1 class="font-semibold leading-[1.4] mb-5" style="font-size:clamp(26px,4.2vw,42px)">試作品の金属研磨を、<br/>1個から承ります。</h1>
-      <p class="text-[14px] md:text-[15px] text-paper/85 leading-[1.9] max-w-[600px]">開発中の部品、展示会に出す見本、量産前の確認用サンプルなど、数量の少ない研磨をお受けしています。図面がそろっていない段階でも、写真や現物からお見積もりします。</p>
+      <p class="text-[16px] md:text-[17px] text-paper/85 leading-[1.9] max-w-[600px]">開発中の部品、展示会に出す見本、量産前の確認用サンプルなど、数量の少ない研磨をお受けしています。図面がそろっていない段階でも、写真や現物からお見積もりします。</p>
       <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-paper text-ink hover:bg-white hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
-        <a href="#flow" class="inline-flex items-center justify-center gap-[10px] px-6 py-3.5 rounded-sm text-[14px] font-semibold tracking-[.06em] border border-paper/40 hover:bg-paper/10 transition-all">ご依頼の流れを見る</a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[17px] bg-paper text-ink hover:bg-white hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
+        <a href="#flow" class="inline-flex items-center justify-center gap-[10px] px-6 py-3.5 rounded-sm text-[16px] font-semibold tracking-[.06em] border border-paper/40 hover:bg-paper/10 transition-all">ご依頼の流れを見る</a>
       </div>
     </div>
   </section>
@@ -559,23 +569,23 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div class="card2">
           <div class="idx">01</div>
-          <div class="font-semibold text-[16px] mb-2">開発中の部品を仕上げたい</div>
-          <p class="text-[13px] leading-[1.9] text-muted">切削や板金でできあがった試作部品の、表面の仕上げだけをお受けします。</p>
+          <div class="font-semibold text-[17px] mb-2">開発中の部品を仕上げたい</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">切削や板金でできあがった試作部品の、表面の仕上げだけをお受けします。</p>
         </div>
         <div class="card2 alt">
           <div class="idx">02</div>
-          <div class="font-semibold text-[16px] mb-2">展示会や撮影に使う見本を磨きたい</div>
-          <p class="text-[13px] leading-[1.9] text-muted">人の目に触れる見本品を、鏡面やヘアラインなど見せたい印象に合わせて仕上げます。</p>
+          <div class="font-semibold text-[17px] mb-2">展示会や撮影に使う見本を磨きたい</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">人の目に触れる見本品を、鏡面やヘアラインなど見せたい印象に合わせて仕上げます。</p>
         </div>
         <div class="card2">
           <div class="idx">03</div>
-          <div class="font-semibold text-[16px] mb-2">量産の前に仕上がりを決めたい</div>
-          <p class="text-[13px] leading-[1.9] text-muted">まず1個を仕上げて現物で確かめ、量産で使う見本を決めるときにお使いください。</p>
+          <div class="font-semibold text-[17px] mb-2">量産の前に仕上がりを決めたい</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">まず1個を仕上げて現物で確かめ、量産で使う見本を決めるときにお使いください。</p>
         </div>
         <div class="card2 alt">
           <div class="idx">04</div>
-          <div class="font-semibold text-[16px] mb-2">数が少なくて頼み先が見つからない</div>
-          <p class="text-[13px] leading-[1.9] text-muted">1個からお受けしています。まとまった数量になるのを待つ必要はありません。</p>
+          <div class="font-semibold text-[17px] mb-2">数が少なくて頼み先が見つからない</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">1個からお受けしています。まとまった数量になるのを待つ必要はありません。</p>
         </div>
       </div>
     </div>
@@ -593,18 +603,18 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
         <div><dt>お見積もり</dt><dd>無料。内容によっては最短即日でお答えします</dd></div>
         <div><dt>対応地域</dt><dd>全国（宅配便・運送便）。川崎・横浜・東京は自社便でも伺えます</dd></div>
       </dl>
-      <p class="text-[13px] leading-[2] text-ink-2 mt-6">仕上げの種類ごとの説明は、<a href="../buff-polishing/" class="text-accent underline underline-offset-4">バフ研磨（鏡面仕上げ）</a>、<a href="../belt-polishing/" class="text-accent underline underline-offset-4">ベルト研磨</a>、<a href="../hairline-finish/" class="text-accent underline underline-offset-4">ヘアライン加工</a>、<a href="../flexible-polishing/" class="text-accent underline underline-offset-4">フレキ研磨（曲面）</a>をご覧ください。</p>
+      <p class="text-[16px] leading-[2] text-ink-2 mt-6">仕上げの種類ごとの説明は、<a href="../buff-polishing/" class="text-accent underline underline-offset-4">バフ研磨（鏡面仕上げ）</a>、<a href="../belt-polishing/" class="text-accent underline underline-offset-4">ベルト研磨</a>、<a href="../hairline-finish/" class="text-accent underline underline-offset-4">ヘアライン加工</a>、<a href="../flexible-polishing/" class="text-accent underline underline-offset-4">フレキ研磨（曲面）</a>をご覧ください。</p>
     </div>
   </section>
 
   <section class="py-10 md:py-12 bg-paper-2 border-y border-line-light text-center">
     <div class="pwrap">
-      <p class="text-ink text-[15px] md:text-[16px] font-semibold mb-5">図面がなくても、写真や現物からお見積もりします。</p>
+      <p class="text-ink text-[17px] md:text-[17px] font-semibold mb-5">図面がなくても、写真や現物からお見積もりします。</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[17px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[17px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div>
     </div>
@@ -613,35 +623,35 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   <section class="py-14 md:py-20">
     <div class="pwrap max-w-[760px]">
       <h2 class="sec-ttl">お見積もりのときに教えていただきたいこと</h2>
-      <p class="text-[14px] leading-[2] text-ink-2 mb-8">決まっている項目だけで大丈夫です。残りはやりとりの中で確認します。</p>
+      <p class="text-[16px] leading-[2] text-ink-2 mb-8">決まっている項目だけで大丈夫です。残りはやりとりの中で確認します。</p>
       <ul class="note-list">
         <li>
           <div class="note-ttl">材質</div>
-          <p class="text-[13px] leading-[1.9] text-muted">分かれば「SUS304」などの種類まで。不明でもかまいません。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">分かれば「SUS304」などの種類まで。不明でもかまいません。</p>
         </li>
         <li>
           <div class="note-ttl">大きさと形</div>
-          <p class="text-[13px] leading-[1.9] text-muted">図面、または写真とおおよその寸法。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">図面、または写真とおおよその寸法。</p>
         </li>
         <li>
           <div class="note-ttl">数量</div>
-          <p class="text-[13px] leading-[1.9] text-muted">試作の個数。量産の予定があれば、その見込みも。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">試作の個数。量産の予定があれば、その見込みも。</p>
         </li>
         <li>
           <div class="note-ttl">磨く範囲</div>
-          <p class="text-[13px] leading-[1.9] text-muted">全体か、一部の面だけか。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">全体か、一部の面だけか。</p>
         </li>
         <li>
           <div class="note-ttl">仕上がりのご希望</div>
-          <p class="text-[13px] leading-[1.9] text-muted">鏡面・光沢・ヘアラインなど。近い見本や写真があると伝わりやすくなります。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">鏡面・光沢・ヘアラインなど。近い見本や写真があると伝わりやすくなります。</p>
         </li>
         <li>
           <div class="note-ttl">希望の納期</div>
-          <p class="text-[13px] leading-[1.9] text-muted">展示会や評価試験など、使う日が決まっている場合はその日付。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">展示会や評価試験など、使う日が決まっている場合はその日付。</p>
         </li>
         <li>
           <div class="note-ttl">次の工程</div>
-          <p class="text-[13px] leading-[1.9] text-muted">めっき・塗装・組み立てなどの予定。</p>
+          <p class="text-[16px] leading-[1.9] text-ink-2">めっき・塗装・組み立てなどの予定。</p>
         </li>
       </ul>
     </div>
@@ -652,28 +662,28 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
       <h2 class="sec-ttl">ご依頼の流れ</h2>
       <div class="step2">
         <div class="pnum">01</div>
-        <div class="font-medium text-[15px] mb-1">ご相談</div>
-        <p class="text-[13px] leading-[1.9] text-muted">フォームかお電話でご連絡ください。種別は「試作・1点もの」をお選びください。</p>
+        <div class="font-medium text-[17px] mb-1">ご相談</div>
+        <p class="text-[16px] leading-[1.9] text-ink-2">フォームかお電話でご連絡ください。種別は「試作・1点もの」をお選びください。</p>
       </div>
       <div class="step2 alt">
         <div class="pnum">02</div>
-        <div class="font-medium text-[15px] mb-1">図面・写真の確認</div>
-        <p class="text-[13px] leading-[1.9] text-muted">図面や写真は、フォーム送信後にメールでお送りください。現物を見て判断することもあります。</p>
+        <div class="font-medium text-[17px] mb-1">図面・写真の確認</div>
+        <p class="text-[16px] leading-[1.9] text-ink-2">図面や写真は、フォーム送信後にメールでお送りください。現物を見て判断することもあります。</p>
       </div>
       <div class="step2">
         <div class="pnum">03</div>
-        <div class="font-medium text-[15px] mb-1">お見積もり</div>
-        <p class="text-[13px] leading-[1.9] text-muted">材質・形・数量・仕上がりのご希望をもとに、費用と納期をお伝えします。</p>
+        <div class="font-medium text-[17px] mb-1">お見積もり</div>
+        <p class="text-[16px] leading-[1.9] text-ink-2">材質・形・数量・仕上がりのご希望をもとに、費用と納期をお伝えします。</p>
       </div>
       <div class="step2 alt">
         <div class="pnum">04</div>
-        <div class="font-medium text-[15px] mb-1">加工</div>
-        <p class="text-[13px] leading-[1.9] text-muted">川崎の工場で、職人が手作業で仕上げます。</p>
+        <div class="font-medium text-[17px] mb-1">加工</div>
+        <p class="text-[16px] leading-[1.9] text-ink-2">川崎の工場で、職人が手作業で仕上げます。</p>
       </div>
       <div class="step2">
         <div class="pnum">05</div>
-        <div class="font-medium text-[15px] mb-1">確認・納品</div>
-        <p class="text-[13px] leading-[1.9] text-muted">仕上がりを確かめてから、発送またはお引き渡しします。</p>
+        <div class="font-medium text-[17px] mb-1">確認・納品</div>
+        <p class="text-[16px] leading-[1.9] text-ink-2">仕上がりを確かめてから、発送またはお引き渡しします。</p>
       </div>
     </div>
   </section>
@@ -684,36 +694,36 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">試作品1個だけでも依頼できますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">できます。1個の試作から、200個ほどの小量産までお受けしています。</p>
+          <div class="font-medium text-[16px] mb-2">試作品1個だけでも依頼できますか？</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">できます。1個の試作から、200個ほどの小量産までお受けしています。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">図面がなくても見積もりできますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">できます。写真・現物・おおよその寸法をお知らせください。図面（PDF・DXFなど）がある場合は、確認がスムーズです。</p>
+          <div class="font-medium text-[16px] mb-2">図面がなくても見積もりできますか？</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">できます。写真・現物・おおよその寸法をお知らせください。図面（PDF・DXFなど）がある場合は、確認がスムーズです。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">仕上がりの程度が決まっていなくても相談できますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">ご相談いただけます。使う場所や見せたい面をお聞きし、鏡面・光沢・ヘアラインなどの種類からご提案します。基準になる見本があれば、あわせてお送りください。</p>
+          <div class="font-medium text-[16px] mb-2">仕上がりの程度が決まっていなくても相談できますか？</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">ご相談いただけます。使う場所や見せたい面をお聞きし、鏡面・光沢・ヘアラインなどの種類からご提案します。基準になる見本があれば、あわせてお送りください。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">試作のあと、数量が増えても続けて頼めますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">200個ほどまでの小量産をお受けしています。試作でご確認いただいた品物を見本にして、仕上がりの基準をそろえます。それを超える数量は、内容を伺ってからお答えします。</p>
+          <div class="font-medium text-[16px] mb-2">試作のあと、数量が増えても続けて頼めますか？</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">200個ほどまでの小量産をお受けしています。試作でご確認いただいた品物を見本にして、仕上がりの基準をそろえます。それを超える数量は、内容を伺ってからお答えします。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">めっきや塗装の前の研磨だけでも頼めますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">お受けしています。次の工程が決まっている場合は、見積もりのときにお知らせください。</p>
+          <div class="font-medium text-[16px] mb-2">めっきや塗装の前の研磨だけでも頼めますか？</div>
+          <p class="text-[16px] leading-[1.9] text-ink-2">お受けしています。次の工程が決まっている場合は、見積もりのときにお知らせください。</p>
         </div>
       </div>
     </div>
@@ -734,10 +744,10 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     <div class="pwrap">
       <p class="sec-ttl">試作品の研磨は、<br/>1個からご相談ください。</p>
       <div class="mt-6"><div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[17px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[17px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div></div>
     </div>

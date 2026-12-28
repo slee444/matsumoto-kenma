@@ -285,6 +285,19 @@
   ]
 }
 </script>
+<style>
+/* 読みやすさ：本文の文字を大きく、濃く */
+main p,main li,main dd{letter-spacing:.02em}
+main .hero-tag{font-size:16px;padding:8px 13px;background:#fff;border-color:rgba(27,58,107,.55)}
+main .hero-metric-num span{font-size:16px;color:#1A1A1E}
+main .hero-metric-label{font-size:15px;color:#1A1A1E;letter-spacing:.02em}
+main .ab-table dt,main .ab-table dd{font-size:16px}
+main .ab-table dt{color:#1A1A1E}
+main .news-v2 time{font-size:15px;color:#1A1A1E}
+main .news-v2 span{font-size:16px}
+main .bg-navy .text-muted-ink{color:rgba(244,242,237,.92)!important}
+@media(max-width:767px){main .hero-tag{font-size:14px;padding:7px 4px;letter-spacing:0}}
+</style>
 </head>
 <body>
 
@@ -520,16 +533,16 @@
         <div class="relative aspect-square w-full max-w-[460px] ml-auto rounded-sm overflow-hidden bg-ink">
           <picture><source srcset="images/work-05.webp" type="image/webp"><img src="images/work-05.jpg" alt="ステンレス製モニュメントの鏡面仕上げ" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high"/></picture>
           <div class="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/60"></div>
-          <div class="absolute left-5 top-5 font-mono text-[10px] tracking-[.22em] text-paper/75">施工実績</div>
+          <div class="absolute left-5 top-5 font-mono text-[13px] tracking-[.22em] text-paper/90">施工実績</div>
           <div class="absolute left-5 right-5 bottom-5 text-paper">
             <div class="font-serif text-2xl font-medium leading-[1.35] mb-3">海辺に立つ<br/>舵輪モニュメント</div>
             <div class="flex gap-5">
-              <div><div class="font-mono text-[9px] tracking-[.18em] text-paper/60">仕上げ</div><div class="font-serif text-[13px] font-medium">鏡面バフ研磨</div></div>
-              <div><div class="font-mono text-[9px] tracking-[.18em] text-paper/60">材質</div><div class="font-serif text-[13px] font-medium">ステンレス</div></div>
+              <div><div class="font-mono text-[13px] tracking-[.18em] text-paper/90">仕上げ</div><div class="font-serif text-[16px] font-medium">鏡面バフ研磨</div></div>
+              <div><div class="font-mono text-[13px] tracking-[.18em] text-paper/90">材質</div><div class="font-serif text-[16px] font-medium">ステンレス</div></div>
             </div>
           </div>
         </div>
-        <div class="absolute -left-8 top-[38%] w-[104px] h-[104px] rounded-full bg-accent text-paper grid place-items-center text-center font-serif text-[13px] leading-[1.4] font-medium tracking-[.1em] shadow-[0_20px_40px_-12px_rgba(27,58,107,.5)] -rotate-[8deg]">
+        <div class="absolute -left-8 top-[38%] w-[104px] h-[104px] rounded-full bg-accent text-paper grid place-items-center text-center font-serif text-[16px] leading-[1.4] font-medium tracking-[.1em] shadow-[0_20px_40px_-12px_rgba(27,58,107,.5)] -rotate-[8deg]">
           <div><span class="block text-[22px] font-semibold mb-[2px]">松</span>職人の<br/>手作業</div>
         </div>
       </div>
@@ -537,17 +550,17 @@
       <!-- Copy -->
       <div class="relative z-10 lg:order-1 pt-[calc(75vw-112px)] md:pt-[calc(75vw-130px)] pb-7 md:pb-12 lg:py-0 text-ink">
         <h1 class="hero-title">
-          <span class="flex items-center gap-3 font-mono text-[11px] leading-normal tracking-[.24em] font-semibold text-muted mb-3 md:mb-7 before:content-[''] before:w-8 before:h-px before:bg-ink">
-            <span>神奈川・川崎</span><span class="font-sans text-[12px] tracking-[.3em]">試作品・小ロットの金属研磨</span>
+          <span class="flex items-center gap-3 font-mono text-[13px] leading-normal tracking-[.08em] md:tracking-[.2em] font-semibold text-ink-2 mb-3 md:mb-7 before:content-[''] before:w-8 before:h-px before:bg-ink">
+            <span>神奈川・川崎</span><span class="font-sans text-[14px] tracking-[.06em] md:tracking-[.2em]">試作品・小ロットの金属研磨</span>
           </span>
           <span class="block">創業58年。</span>
           <span class="block">磨き続けた<span class="text-accent font-semibold">信頼</span><span class="inline-block">と技術。</span></span>
         </h1>
-        <p class="font-serif text-[14px] md:text-[17px] leading-[1.8] md:leading-[2.0] text-ink-2 max-w-[540px] mb-4 md:mb-6 text-pretty">
+        <p class="font-serif text-[16px] md:text-[18px] leading-[1.8] md:leading-[2.0] text-ink-2 max-w-[540px] mb-4 md:mb-6 text-pretty">
           <span class="md:hidden">試作品1個から、鏡面仕上げ・ヘアライン加工など、金属の表面を川崎の職人が手作業で仕上げます。</span><span class="hidden md:inline">バフ研磨（鏡面仕上げ）・ベルト研磨・ヘアライン加工・曲面研磨まで。ステンレス・アルミ・真鍮・鉄などの金属を、試作品1個から川崎の職人が手作業で仕上げます。</span>
         </p>
 
-        <ul class="grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5 md:gap-2 mb-4 md:mb-9 max-w-[560px]">
+        <ul class="grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5 md:gap-2 mb-4 md:mb-9">
           <li class="hero-tag">図面なしでも見積もり</li>
           <li class="hero-tag">試作品1個から対応</li>
           <li class="hero-tag">最短即日で回答</li>
@@ -555,18 +568,18 @@
         </ul>
 
         <div class="flex flex-col sm:flex-row gap-2.5 md:gap-3">
-          <a href="contact/" class="inline-flex items-center justify-center gap-3 px-6 py-3.5 md:py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">
+          <a href="contact/" class="inline-flex items-center justify-center gap-3 px-6 py-3.5 md:py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[17px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">
             無料で見積もりを相談する <span>→</span>
           </a>
           <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-2.5 md:py-3 border rounded-sm transition-all border-ink text-ink bg-paper/70 hover:bg-ink hover:text-paper">
             <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
             <span class="text-left leading-tight">
-              <span class="block font-mono text-[16px] md:text-[17px] font-medium">044-333-8412</span>
-              <span class="block font-mono text-[9px] tracking-[.12em] opacity-75">平日 8:30–18:00 / 土日祝休</span>
+              <span class="block font-mono text-[17px] md:text-[18px] font-medium">044-333-8412</span>
+              <span class="block font-mono text-[13px] tracking-[.12em] opacity-75">平日 8:30–18:00 / 土日祝休</span>
             </span>
           </a>
         </div>
-        <p class="text-[11px] md:text-[12px] text-muted mt-2 md:mt-3">※ 営業・勧誘のお電話はお断りしています</p>
+        <p class="text-[13px] md:text-[14px] text-muted mt-2 md:mt-3">※ 営業・勧誘のお電話はお断りしています</p>
       </div>
     </div>
 
@@ -580,8 +593,8 @@
 
     <!-- Clients -->
     <div class="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-6 mt-5">
-      <div class="font-mono text-[11px] tracking-[.2em] font-semibold text-muted shrink-0">主な取引先</div>
-      <ul class="flex flex-wrap gap-x-5 gap-y-1 font-serif text-[13px] md:text-[14px] font-medium text-ink-2">
+      <div class="font-mono text-[13px] tracking-[.2em] font-semibold text-muted shrink-0">主な取引先</div>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 font-serif text-[16px] md:text-[16px] font-medium text-ink-2">
         <li class="whitespace-nowrap">富士電機株式会社</li><li class="whitespace-nowrap">JFEエンジニアリング株式会社</li><li class="whitespace-nowrap">株式会社池田工業所</li><li class="whitespace-nowrap">横浜機工株式会社</li><li class="whitespace-nowrap text-muted font-normal">ほか</li>
       </ul>
     </div>
@@ -594,10 +607,10 @@
 
     <!-- Section header -->
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted-ink flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-paper/[.15]">金属研磨技術</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted-ink flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-paper/[.15]">金属研磨技術</div>
       <div>
         <h2 id="services-heading" class="sec-title text-paper">4種類の金属研磨に<br/>対応しています。</h2>
-        <p class="font-serif text-muted-ink text-[14px] md:text-[15px] max-w-[640px] leading-[1.9]">材質・形・仕上がりのご希望に合わせて、合った研磨方法を選びます。複雑な形や、一点ものの加工もお受けしています。</p>
+        <p class="font-serif text-muted-ink text-[16px] md:text-[17px] max-w-[640px] leading-[1.9]">材質・形・仕上がりのご希望に合わせて、合った研磨方法を選びます。複雑な形や、一点ものの加工もお受けしています。</p>
       </div>
     </div>
 
@@ -605,38 +618,38 @@
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-paper/10 border border-paper/10">
       <a href="polishing/buff-polishing/" class="svc bg-navy-2 p-6 md:p-8 pb-10 md:pb-11 relative sm:min-h-[280px] lg:min-h-[340px] flex flex-col hover:bg-navy transition-colors">
         <div class="w-10 h-10 md:w-12 md:h-12 border border-paper/30 rounded-full grid place-items-center mb-4 md:mb-5 font-serif text-xl md:text-[22px] text-paper">✦</div>
-        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">バフ研磨<span class="block font-mono text-[10px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">鏡面仕上げ</span></div>
-        <div class="text-[13px] leading-[1.8] text-paper/90 flex-1">鏡のような光沢に仕上げます。サビにくくなる効果も。装飾品から産業機器・精密機器まで。</div>
-        <div class="mt-4 font-mono text-[11px] tracking-[.18em] text-paper/80">詳しく見る →</div>
+        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">バフ研磨<span class="block font-mono text-[13px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">鏡面仕上げ</span></div>
+        <div class="text-[16px] leading-[1.8] text-paper/90 flex-1">鏡のような光沢に仕上げます。サビにくくなる効果も。装飾品から産業機器・精密機器まで。</div>
+        <div class="mt-4 font-mono text-[13px] tracking-[.18em] text-paper/90">詳しく見る →</div>
       </a>
       <a href="polishing/belt-polishing/" class="svc bg-navy-2 p-6 md:p-8 pb-10 md:pb-11 relative sm:min-h-[280px] lg:min-h-[340px] flex flex-col hover:bg-navy transition-colors">
         <div class="w-10 h-10 md:w-12 md:h-12 border border-paper/30 rounded-full grid place-items-center mb-4 md:mb-5 font-serif text-xl md:text-[22px] text-paper">≡</div>
-        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">ベルト研磨<span class="block font-mono text-[10px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">バリ取り・形の調整</span></div>
-        <div class="text-[13px] leading-[1.8] text-paper/90 flex-1">バリ取りや形の調整、寸法を図面どおりに合わせる作業。荒削りから仕上げまで対応します。</div>
-        <div class="mt-4 font-mono text-[11px] tracking-[.18em] text-paper/80">詳しく見る →</div>
+        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">ベルト研磨<span class="block font-mono text-[13px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">バリ取り・形の調整</span></div>
+        <div class="text-[16px] leading-[1.8] text-paper/90 flex-1">バリ取りや形の調整、寸法を図面どおりに合わせる作業。荒削りから仕上げまで対応します。</div>
+        <div class="mt-4 font-mono text-[13px] tracking-[.18em] text-paper/90">詳しく見る →</div>
       </a>
       <a href="polishing/hairline-finish/" class="svc bg-navy-2 p-6 md:p-8 pb-10 md:pb-11 relative sm:min-h-[280px] lg:min-h-[340px] flex flex-col hover:bg-navy transition-colors">
         <div class="w-10 h-10 md:w-12 md:h-12 border border-paper/30 rounded-full grid place-items-center mb-4 md:mb-5 font-serif text-xl md:text-[22px] text-paper">∥</div>
-        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">ヘアライン加工<span class="block font-mono text-[10px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">一方向の線模様</span></div>
-        <div class="text-[13px] leading-[1.8] text-paper/90 flex-1">細い線を一方向にそろえる仕上げ。建築金物・パネル・家電の外装に。</div>
-        <div class="mt-4 font-mono text-[11px] tracking-[.18em] text-paper/80">詳しく見る →</div>
+        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">ヘアライン加工<span class="block font-mono text-[13px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">一方向の線模様</span></div>
+        <div class="text-[16px] leading-[1.8] text-paper/90 flex-1">細い線を一方向にそろえる仕上げ。建築金物・パネル・家電の外装に。</div>
+        <div class="mt-4 font-mono text-[13px] tracking-[.18em] text-paper/90">詳しく見る →</div>
       </a>
       <a href="polishing/flexible-polishing/" class="svc bg-navy-2 p-6 md:p-8 pb-10 md:pb-11 relative sm:min-h-[280px] lg:min-h-[340px] flex flex-col hover:bg-navy transition-colors">
         <div class="w-10 h-10 md:w-12 md:h-12 border border-paper/30 rounded-full grid place-items-center mb-4 md:mb-5 font-serif text-xl md:text-[22px] text-paper">◇</div>
-        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">フレキ研磨／曲面研磨<span class="block font-mono text-[10px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">複雑な形の手仕上げ</span></div>
-        <div class="text-[13px] leading-[1.8] text-paper/90 flex-1">曲面・R形状・球面・段差など、複雑な形も均一に仕上げます。補修や磨き直しにも対応。</div>
-        <div class="mt-4 font-mono text-[11px] tracking-[.18em] text-paper/80">詳しく見る →</div>
+        <div class="font-serif text-xl md:text-[22px] font-medium mb-2 leading-[1.35]">フレキ研磨／曲面研磨<span class="block font-mono text-[13px] text-muted-ink tracking-[.22em] mt-1.5 font-normal">複雑な形の手仕上げ</span></div>
+        <div class="text-[16px] leading-[1.8] text-paper/90 flex-1">曲面・R形状・球面・段差など、複雑な形も均一に仕上げます。補修や磨き直しにも対応。</div>
+        <div class="mt-4 font-mono text-[13px] tracking-[.18em] text-paper/90">詳しく見る →</div>
       </a>
     </div>
     <div class="mt-5 text-right">
-      <a href="polishing/" class="font-mono text-[12px] tracking-[.18em] text-paper/85 hover:text-paper hover:underline underline-offset-4 transition-colors">金属研磨技術 一覧を見る →</a>
+      <a href="polishing/" class="font-mono text-[14px] tracking-[.18em] text-paper/85 hover:text-paper hover:underline underline-offset-4 transition-colors">金属研磨技術 一覧を見る →</a>
     </div>
 
     <!-- Note bar -->
     <div class="mt-10 p-5 md:p-7 md:px-8 border border-paper/[.15] flex flex-col md:grid md:grid-cols-[auto_1fr_auto] gap-4 md:gap-8 items-start md:items-center">
-      <div class="font-serif text-[16px] md:text-[18px] font-medium">試作の1個から、数百個の小量産まで。</div>
-      <div class="text-[13px] text-muted-ink leading-[1.8]">材質：ステンレス／アルミ／鉄／真鍮／銅／チタン／各種合金。<br/>対応サイズ：板材〜1000mm、パイプ〜φ150×1000mm、長尺物〜1200mm。<br/>図面がなくても、写真・現物でお見積もりします（最短即日）。</div>
-      <a href="contact/" class="inline-flex items-center justify-center gap-[10px] w-full md:w-auto px-6 py-4 md:px-6 md:py-[14px] rounded-sm text-[14px] md:text-[15px] font-semibold tracking-[.06em] bg-paper text-navy hover:bg-accent-ink hover:text-paper transition-all whitespace-nowrap">見積を相談する →</a>
+      <div class="font-serif text-[17px] md:text-[18px] font-medium">試作の1個から、数百個の小量産まで。</div>
+      <div class="text-[16px] text-muted-ink leading-[1.8]">材質：ステンレス／アルミ／鉄／真鍮／銅／チタン／各種合金。<br/>対応サイズ：板材〜1000mm、パイプ〜φ150×1000mm、長尺物〜1200mm。<br/>図面がなくても、写真・現物でお見積もりします（最短即日）。</div>
+      <a href="contact/" class="inline-flex items-center justify-center gap-[10px] w-full md:w-auto px-6 py-4 md:px-6 md:py-[14px] rounded-sm text-[16px] md:text-[17px] font-semibold tracking-[.06em] bg-paper text-navy hover:bg-accent-ink hover:text-paper transition-all whitespace-nowrap">見積を相談する →</a>
     </div>
   </div>
 </section>
@@ -645,29 +658,29 @@
 <section class="py-10 md:py-14 lg:py-[80px] bg-paper" id="prototype">
   <div class="wrap">
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/[.15]">法人のお客さまへ</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/[.15]">法人のお客さまへ</div>
       <div>
         <h2 class="sec-title">試作品の研磨を、<br/>1個から承ります。</h2>
-        <p class="font-serif text-muted text-[14px] md:text-[15px] max-w-[640px] leading-[1.9]">開発中の部品、展示会の見本、量産前の確認用サンプルなど、数量の少ない金属研磨をお受けしています。</p>
+        <p class="font-serif text-muted text-[16px] md:text-[17px] max-w-[640px] leading-[1.9]">開発中の部品、展示会の見本、量産前の確認用サンプルなど、数量の少ない金属研磨をお受けしています。</p>
       </div>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-8">
       <div class="border-t-2 border-accent pt-4">
-        <h3 class="font-serif text-[16px] md:text-[18px] font-medium mb-2">試作部品の仕上げだけでも</h3>
-        <p class="text-[13px] leading-[1.9] text-ink-2">切削や板金でできあがった部品を、鏡面・光沢・ヘアラインなどに仕上げます。</p>
+        <h3 class="font-serif text-[17px] md:text-[18px] font-medium mb-2">試作部品の仕上げだけでも</h3>
+        <p class="text-[16px] leading-[1.9] text-ink-2">切削や板金でできあがった部品を、鏡面・光沢・ヘアラインなどに仕上げます。</p>
       </div>
       <div class="border-t-2 border-accent pt-4">
-        <h3 class="font-serif text-[16px] md:text-[18px] font-medium mb-2">図面が固まる前でも</h3>
-        <p class="text-[13px] leading-[1.9] text-ink-2">写真・現物・おおよその寸法からお見積もりします。内容によっては最短即日でお答えします。</p>
+        <h3 class="font-serif text-[17px] md:text-[18px] font-medium mb-2">図面が固まる前でも</h3>
+        <p class="text-[16px] leading-[1.9] text-ink-2">写真・現物・おおよその寸法からお見積もりします。内容によっては最短即日でお答えします。</p>
       </div>
       <div class="border-t-2 border-accent pt-4">
-        <h3 class="font-serif text-[16px] md:text-[18px] font-medium mb-2">試作から小量産まで</h3>
-        <p class="text-[13px] leading-[1.9] text-ink-2">1個の試作から、200個ほどの小量産までお受けします。通常の納期は7〜10営業日です。</p>
+        <h3 class="font-serif text-[17px] md:text-[18px] font-medium mb-2">試作から小量産まで</h3>
+        <p class="text-[16px] leading-[1.9] text-ink-2">1個の試作から、200個ほどの小量産までお受けします。通常の納期は7〜10営業日です。</p>
       </div>
     </div>
     <div class="flex flex-col sm:flex-row gap-3 mt-8 md:mt-10">
-      <a href="contact/" class="inline-flex items-center justify-center gap-3 px-6 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
-      <a href="polishing/prototype/" class="inline-flex items-center justify-center gap-3 px-6 py-4 border border-ink rounded-sm font-semibold tracking-[.06em] text-[14px] hover:bg-ink hover:text-paper transition-all">試作品の研磨について詳しく見る</a>
+      <a href="contact/" class="inline-flex items-center justify-center gap-3 px-6 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[17px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">試作品の見積もりを相談する <span>→</span></a>
+      <a href="polishing/prototype/" class="inline-flex items-center justify-center gap-3 px-6 py-4 border border-ink rounded-sm font-semibold tracking-[.06em] text-[16px] hover:bg-ink hover:text-paper transition-all">試作品の研磨について詳しく見る</a>
     </div>
   </div>
 </section>
@@ -677,14 +690,14 @@
   <div class="wrap">
 
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">加工実績</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">加工実績</div>
       <div>
         <h2 id="works-heading" class="sec-title">金属研磨の<br/>加工実績。</h2>
-        <p class="font-serif text-muted text-[14px] md:text-[15px] max-w-[640px] leading-[1.9]">精密機器の部品から発電設備の部材、楽器・工芸品の鏡面仕上げまで。素材と用途に合わせて、仕上げ方を選んでいます。</p>
+        <p class="font-serif text-muted text-[16px] md:text-[17px] max-w-[640px] leading-[1.9]">精密機器の部品から発電設備の部材、楽器・工芸品の鏡面仕上げまで。素材と用途に合わせて、仕上げ方を選んでいます。</p>
         <div class="flex flex-wrap gap-2 mt-5">
-          <span class="font-mono text-[10px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">精密機械 / 計測機器</span>
-          <span class="font-mono text-[10px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">エネルギー / 産業設備</span>
-          <span class="font-mono text-[10px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">楽器 / 工芸 / 美術</span>
+          <span class="font-mono text-[13px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">精密機械 / 計測機器</span>
+          <span class="font-mono text-[13px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">エネルギー / 産業設備</span>
+          <span class="font-mono text-[13px] tracking-[.18em] text-muted border border-ink/20 px-3 py-1.5 rounded-sm">楽器 / 工芸 / 美術</span>
         </div>
       </div>
     </div>
@@ -696,10 +709,10 @@
           <picture><source srcset="images/work-01.webp" type="image/webp"><img src="images/work-01.jpg" alt="タービンブレード 鏡面仕上げ" loading="lazy" class="wk-img absolute inset-0 w-full h-full object-cover transition-transform duration-[800ms] ease-out"/></picture>
           <div class="absolute inset-0 bg-gradient-to-b from-black/15 via-transparent to-black/75 z-10"></div>
         </div>
-        <div class="absolute top-4 left-4 font-mono text-[10px] tracking-[.2em] text-paper/60 z-20">実績 一</div>
+        <div class="absolute top-4 left-4 font-mono text-[13px] tracking-[.2em] text-paper/90 z-20">実績 一</div>
         <div class="absolute inset-x-0 bottom-0 p-5 md:p-6 text-paper z-20">
-          <div class="font-mono text-[10px] tracking-[.2em] text-paper/80 mb-2">タービンブレード</div>
-          <div class="font-serif text-[17px] md:text-xl font-medium leading-[1.4]">タービンブレード / 鏡面仕上げ<span class="block font-mono text-[10px] tracking-[.14em] text-paper/55 mt-1.5 font-normal">ステンレス／鏡面仕上げ</span></div>
+          <div class="font-mono text-[13px] tracking-[.2em] text-paper/90 mb-2">タービンブレード</div>
+          <div class="font-serif text-[18px] md:text-xl font-medium leading-[1.4]">タービンブレード / 鏡面仕上げ<span class="block font-mono text-[13px] tracking-[.14em] text-paper/90 mt-1.5 font-normal">ステンレス／鏡面仕上げ</span></div>
         </div>
       </div>
       <div class="wk relative cursor-pointer overflow-hidden aspect-[4/3] lg:col-span-6">
@@ -707,29 +720,29 @@
           <picture><source srcset="images/work-05.webp" type="image/webp"><img src="images/work-05.jpg" alt="ステンレス製モニュメント" loading="lazy" class="wk-img absolute inset-0 w-full h-full object-cover transition-transform duration-[800ms] ease-out"/></picture>
           <div class="absolute inset-0 bg-gradient-to-b from-black/15 via-transparent to-black/75 z-10"></div>
         </div>
-        <div class="absolute top-4 left-4 font-mono text-[10px] tracking-[.2em] text-paper/60 z-20">実績 二</div>
+        <div class="absolute top-4 left-4 font-mono text-[13px] tracking-[.2em] text-paper/90 z-20">実績 二</div>
         <div class="absolute inset-x-0 bottom-0 p-5 md:p-6 text-paper z-20">
-          <div class="font-mono text-[10px] tracking-[.2em] text-paper/80 mb-2">屋外モニュメント</div>
-          <div class="font-serif text-[17px] md:text-xl font-medium leading-[1.4]">屋外モニュメント / 鏡面バフ<span class="block font-mono text-[10px] tracking-[.14em] text-paper/55 mt-1.5 font-normal">ステンレス／海辺に置くための耐候仕上げ</span></div>
+          <div class="font-mono text-[13px] tracking-[.2em] text-paper/90 mb-2">屋外モニュメント</div>
+          <div class="font-serif text-[18px] md:text-xl font-medium leading-[1.4]">屋外モニュメント / 鏡面バフ<span class="block font-mono text-[13px] tracking-[.14em] text-paper/90 mt-1.5 font-normal">ステンレス／海辺に置くための耐候仕上げ</span></div>
         </div>
       </div>
     </div>
 
     <!-- Works: text list -->
     <div class="mt-10 md:mt-14 border-t border-paper/[.15] pt-8 md:pt-10">
-      <div class="font-mono text-[10px] tracking-[.22em] text-muted-ink mb-6">加工実績一覧</div>
+      <div class="font-mono text-[13px] tracking-[.22em] text-muted-ink mb-6">加工実績一覧</div>
       <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3">
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>タービンブレード研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>タービンノズル研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>金管楽器のバフ研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>スクリュー研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>反射鏡のバフ研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>帝国ホテル エレベーター内 真鍮額縁のバフ研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>化粧品ディスプレイのバフ研磨</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>自動改札機のヘアライン仕上げ</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>東京モーターショー 展示車アルミ製ボンネットの鏡面仕上げ</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>展示用ボルトナットの鏡面仕上げ</li>
-        <li class="flex items-start gap-2 font-serif text-[14px] md:text-[15px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[10px] mt-[5px] shrink-0">●</span>溶接前の開先加工</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>タービンブレード研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>タービンノズル研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>金管楽器のバフ研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>スクリュー研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>反射鏡のバフ研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>帝国ホテル エレベーター内 真鍮額縁のバフ研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>化粧品ディスプレイのバフ研磨</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>自動改札機のヘアライン仕上げ</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>東京モーターショー 展示車アルミ製ボンネットの鏡面仕上げ</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>展示用ボルトナットの鏡面仕上げ</li>
+        <li class="flex items-start gap-2 font-serif text-[16px] md:text-[17px] text-ink leading-[1.7]"><span class="font-mono text-accent-ink text-[13px] mt-[5px] shrink-0">●</span>溶接前の開先加工</li>
       </ul>
     </div>
   </div>
@@ -740,7 +753,7 @@
   <div class="wrap">
 
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">会社情報</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">会社情報</div>
       <div>
         <h2 id="about-heading" class="sec-title">川崎で58年、<br/>金属を磨いてきました。</h2>
       </div>
@@ -748,18 +761,18 @@
 
     <div class="grid grid-cols-1 gap-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-20">
       <div class="ab-copy">
-        <p class="font-serif text-[15px] md:text-[16px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">1967年、川崎区で金属研磨の小さな工場として始まりました。職人の手作業と機械研磨を組み合わせて、ステンレス・アルミ・鉄・真鍮・銅・チタンなど、さまざまな金属の表面を仕上げています。</p>
-        <p class="font-serif text-[15px] md:text-[16px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">タービンブレードの鏡面仕上げ、展示車のアルミボンネット、エレベーターの真鍮額縁の修復など、機械だけでは難しい曲面や一点ものの装飾、急ぎの補修は、職人の手と目でこそきれいに仕上がります。</p>
-        <p class="font-serif text-[15px] md:text-[16px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">「もう一度この輝きを見たい」というご期待に応えること。それが私たちの仕事です。</p>
+        <p class="font-serif text-[17px] md:text-[17px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">1967年、川崎区で金属研磨の小さな工場として始まりました。職人の手作業と機械研磨を組み合わせて、ステンレス・アルミ・鉄・真鍮・銅・チタンなど、さまざまな金属の表面を仕上げています。</p>
+        <p class="font-serif text-[17px] md:text-[17px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">タービンブレードの鏡面仕上げ、展示車のアルミボンネット、エレベーターの真鍮額縁の修復など、機械だけでは難しい曲面や一点ものの装飾、急ぎの補修は、職人の手と目でこそきれいに仕上がります。</p>
+        <p class="font-serif text-[17px] md:text-[17px] leading-[2.1] md:leading-[2.2] text-ink-2 mb-5 text-pretty">「もう一度この輝きを見たい」というご期待に応えること。それが私たちの仕事です。</p>
         <!-- 代表写真 -->
         <div class="relative mt-8 overflow-hidden bg-paper-2 aspect-[3/4] max-w-[220px] mx-auto">
           <picture><source srcset="images/representative.webp" type="image/webp"><img src="images/representative.jpg" alt="代表取締役 松本 昌浩" loading="lazy" class="w-full h-full object-cover object-top" onerror="this.parentElement.parentElement.classList.add('placeholder-ph')"/></picture>
           <div class="absolute inset-0 hidden items-center justify-center flex-col gap-2 text-muted placeholder-ph:flex">
             <svg class="w-10 h-10 stroke-current fill-none stroke-[1.2] opacity-40" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-            <span class="text-[11px] tracking-[.14em] opacity-40">representative.jpg</span>
+            <span class="text-[13px] tracking-[.14em] opacity-40">representative.jpg</span>
           </div>
           <div class="absolute bottom-0 left-0 right-0 bg-ink/60 px-4 py-2.5 text-paper">
-            <div class="font-serif text-[13px] font-medium">代表取締役　松本 昌浩</div>
+            <div class="font-serif text-[16px] font-medium">代表取締役　松本 昌浩</div>
           </div>
         </div>
       </div>
@@ -786,10 +799,10 @@
   <div class="wrap">
 
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted-ink flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-paper/[.15]">アクセス</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted-ink flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-paper/[.15]">アクセス</div>
       <div>
         <h2 id="access-heading" class="sec-title text-paper">川崎市川崎区の<br/>工場へのアクセス。</h2>
-        <p class="font-serif text-muted-ink text-[14px] md:text-[15px] max-w-[640px] leading-[1.9]">全国からのご依頼に対応しています。まずはお気軽にご相談ください。</p>
+        <p class="font-serif text-muted-ink text-[16px] md:text-[17px] max-w-[640px] leading-[1.9]">全国からのご依頼に対応しています。まずはお気軽にご相談ください。</p>
       </div>
     </div>
 
@@ -810,36 +823,36 @@
       <div class="divide-y divide-paper/[.12]">
         <!-- 所在地 -->
         <div class="py-4 md:py-[22px] grid grid-cols-[100px_1fr] md:grid-cols-[120px_1fr] gap-4 md:gap-6">
-          <div class="font-mono text-[10px] md:text-[11px] tracking-[.18em] text-muted-ink pt-1">所在地</div>
-          <div class="font-serif text-[14px] md:text-[16px] leading-[1.7]">〒210-0851<br/><span class="font-sans text-[14px] md:text-[16px]">神奈川県川崎市川崎区浜町 3-9-22</span></div>
+          <div class="font-mono text-[13px] md:text-[13px] tracking-[.18em] text-muted-ink pt-1">所在地</div>
+          <div class="font-serif text-[16px] md:text-[17px] leading-[1.7]">〒210-0851<br/><span class="font-sans text-[16px] md:text-[17px]">神奈川県川崎市川崎区浜町 3-9-22</span></div>
         </div>
         <!-- 電車 -->
         <div class="py-4 md:py-[22px] grid grid-cols-[100px_1fr] md:grid-cols-[120px_1fr] gap-4 md:gap-6">
-          <div class="font-mono text-[10px] md:text-[11px] tracking-[.18em] text-muted-ink pt-1 flex items-start gap-1.5">
+          <div class="font-mono text-[13px] md:text-[13px] tracking-[.18em] text-muted-ink pt-1 flex items-start gap-1.5">
             <svg class="w-3.5 h-3.5 mt-0.5 shrink-0 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 14h16M8 18h.01M16 18h.01M9 2v4M15 2v4"/></svg>
             電車
           </div>
-          <div class="text-[13px] md:text-[14px] leading-[1.85] text-paper/90">
+          <div class="text-[16px] md:text-[16px] leading-[1.85] text-paper/90">
             JR線川崎駅東口より、臨港バス8番線「川22 三井埠頭行き」乗車。<br/>
             「浜町三丁目」バス停下車、徒歩約1分。
           </div>
         </div>
         <!-- お車 -->
         <div class="py-4 md:py-[22px] grid grid-cols-[100px_1fr] md:grid-cols-[120px_1fr] gap-4 md:gap-6">
-          <div class="font-mono text-[10px] md:text-[11px] tracking-[.18em] text-muted-ink pt-1 flex items-start gap-1.5">
+          <div class="font-mono text-[13px] md:text-[13px] tracking-[.18em] text-muted-ink pt-1 flex items-start gap-1.5">
             <svg class="w-3.5 h-3.5 mt-0.5 shrink-0 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M5 12h14"/></svg>
             お車
           </div>
-          <div class="text-[13px] md:text-[14px] leading-[1.85] text-paper/90">
+          <div class="text-[16px] md:text-[16px] leading-[1.85] text-paper/90">
             首都高速横羽線・大師出口より産業道路を直進し約3.5km。<br/>
             「浅野工業団地入口（交差点）」を右折、176m直進後に右折し78m。
           </div>
         </div>
         <!-- 駐車場 -->
         <div class="py-4 md:py-[22px] grid grid-cols-[100px_1fr] md:grid-cols-[120px_1fr] gap-4 md:gap-6">
-          <div class="font-mono text-[10px] md:text-[11px] tracking-[.18em] text-muted-ink pt-1">駐車場</div>
-          <div class="text-[13px] md:text-[14px] leading-[1.85] text-paper/90">
-            1台あり<span class="font-sans text-[12px] text-muted-ink ml-2">※事前にご連絡ください</span>
+          <div class="font-mono text-[13px] md:text-[13px] tracking-[.18em] text-muted-ink pt-1">駐車場</div>
+          <div class="text-[16px] md:text-[16px] leading-[1.85] text-paper/90">
+            1台あり<span class="font-sans text-[14px] text-muted-ink ml-2">※事前にご連絡ください</span>
           </div>
         </div>
       </div>
@@ -854,7 +867,7 @@
       <div>
         <div class="flex items-end justify-between mb-5">
           <h2 class="text-[22px] md:text-[26px] font-bold text-ink">お知らせ</h2>
-          <a href="news/" class="text-[14px] font-bold text-accent-ink hover:underline">一覧を見る →</a>
+          <a href="news/" class="text-[16px] font-bold text-accent-ink hover:underline">一覧を見る →</a>
         </div>
         <ul class="news-v2" id="news-list" data-news-src="news/posts.txt" data-news-base="news/" data-news-limit="3">
           <li><a href="news/"><time>2026.07.20</time><span>ウェブサイトと代表アドレスをリニューアルしました</span></a></li>
@@ -863,7 +876,7 @@
       <div id="column-preview">
         <div class="flex items-end justify-between mb-5">
           <h2 class="text-[22px] md:text-[26px] font-bold text-ink">コラム</h2>
-          <a href="column/" class="text-[14px] font-bold text-accent-ink hover:underline">一覧を見る →</a>
+          <a href="column/" class="text-[16px] font-bold text-accent-ink hover:underline">一覧を見る →</a>
         </div>
         <ul class="news-v2">
           <li><a href="column/food-medical-equipment-polishing/"><time>2026.08.25</time><span>食品機械・医療機器の研磨とは？衛生面で求められるRa値と注意点</span></a></li>
@@ -880,7 +893,7 @@
   <div class="wrap">
 
     <div class="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-5 md:gap-10 mb-8 md:mb-12 items-end">
-      <div class="font-mono text-[12px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">よくある質問</div>
+      <div class="font-mono text-[14px] tracking-[.22em] font-semibold text-muted flex items-center gap-3 after:content-[''] after:flex-1 after:h-px after:bg-ink/20">よくある質問</div>
       <div>
         <h2 id="faq-heading" class="sec-title">金属研磨について<br/>よくある質問。</h2>
       </div>
@@ -890,10 +903,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">図面がなくても見積は可能ですか。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">図面がなくても見積は可能ですか。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>もちろん可能です。図面（PDF / DXF 等）をいただける場合はスムーズですが、現物サンプル・写真だけでもお見積りいたします。内容によっては最短即日でご回答可能です。</span>
         </div></div></div>
@@ -901,10 +914,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">試作品 1 個や小ロットでも対応してもらえますか。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">試作品 1 個や小ロットでも対応してもらえますか。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>1 個（単品・試作）から、小ロット（〜30 個）、小量産（〜200 個）までお引き受けしています。試作品・補修品・美術工芸品などの一点ものまで幅広く対応可能です。</span>
         </div></div></div>
@@ -912,10 +925,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">対応できる素材を教えてください。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">対応できる素材を教えてください。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>ステンレス、アルミ、鉄、真鍮、銅、チタン、各種合金に対応しています。メッキ品・塗装品の下地処理もご相談ください。</span>
         </div></div></div>
@@ -923,10 +936,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">最大どのくらいの大きさまで対応できますか。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">最大どのくらいの大きさまで対応できますか。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>板材は〜1000mm、パイプは〜φ150 × 1000mm、長尺物は〜1200mm が目安です。これを超える大物や現地仕上げが必要な案件も、事前にご相談いただければ対応を検討いたします。</span>
         </div></div></div>
@@ -934,10 +947,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">納期はどのくらいかかりますか。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">納期はどのくらいかかりますか。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>通常 7〜10 営業日、特急便は 5 営業日が目安です。スケジュール調整により最短 3 日〜のご相談も可能ですので、お急ぎの場合はお電話にてご連絡ください。</span>
         </div></div></div>
@@ -945,10 +958,10 @@
       <div class="faq-item border-b border-line-light">
         <button class="faq-q w-full grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 py-4 md:py-[26px] text-left items-center font-serif">
           <span class="font-serif text-xl md:text-2xl text-accent font-medium">Q</span>
-          <span class="text-[14px] md:text-[17px] font-medium leading-[1.5]">遠方でも依頼できますか。</span>
+          <span class="text-[16px] md:text-[18px] font-medium leading-[1.5]">遠方でも依頼できますか。</span>
           <span class="plus relative w-5 h-5 justify-self-end"></span>
         </button>
-        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[13px] md:text-[14px] leading-[1.9] text-ink-2">
+        <div class="faq-a"><div class="faq-a-in"><div class="grid grid-cols-[36px_1fr_24px] md:grid-cols-[60px_1fr_40px] gap-3 md:gap-5 pb-5 md:pb-7 text-[16px] md:text-[16px] leading-[1.9] text-ink-2">
           <span class="font-serif text-xl md:text-2xl text-muted font-medium">A</span>
           <span>関東全域（川崎・横浜・東京中心）をメインに、全国対応可能です。宅配便・運送便でお送りいただければ遠方からも承ります。梱包・返送についてもお気軽にご相談ください。</span>
         </div></div></div>
@@ -961,22 +974,22 @@
 <section class="py-10 md:py-14 lg:py-[80px] bg-paper relative overflow-hidden" id="contact">
   <div class="contact-wm">研磨</div>
   <div class="wrap text-center max-w-[820px] mx-auto relative z-10">
-    <div class="font-mono text-[11px] tracking-[.26em] font-semibold text-accent mb-5">お問い合わせ</div>
+    <div class="font-mono text-[13px] tracking-[.26em] font-semibold text-accent mb-5">お問い合わせ</div>
     <p class="cta-h2">まずは、<br/>お気軽にご相談ください。</p>
-    <p class="font-serif text-muted text-[14px] md:text-[16px] leading-[2] mb-10 md:mb-12 max-w-[600px] mx-auto text-pretty">お見積もりは無料です。お電話・フォームのどちらからでも受け付けています。<br/>図面がなくても、ご希望をお聞かせいただければ合った仕上げをご提案します。</p>
+    <p class="font-serif text-muted text-[16px] md:text-[17px] leading-[2] mb-10 md:mb-12 max-w-[600px] mx-auto text-pretty">お見積もりは無料です。お電話・フォームのどちらからでも受け付けています。<br/>図面がなくても、ご希望をお聞かせいただければ合った仕上げをご提案します。</p>
     <div class="flex flex-col sm:flex-row gap-3 md:gap-[14px] justify-center">
-      <a href="contact/" class="inline-flex items-center justify-center gap-4 px-6 py-4 md:px-8 md:py-6 bg-ink text-paper rounded-sm font-semibold tracking-[.08em] text-[13px] md:text-[14px] hover:bg-accent hover:-translate-y-px transition-all">
+      <a href="contact/" class="inline-flex items-center justify-center gap-4 px-6 py-4 md:px-8 md:py-6 bg-ink text-paper rounded-sm font-semibold tracking-[.08em] text-[16px] md:text-[16px] hover:bg-accent hover:-translate-y-px transition-all">
         1分でお問い合わせ <span>→</span>
       </a>
       <div class="flex flex-col items-center gap-2">
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-4 px-5 py-4 md:px-7 md:py-5 border border-ink rounded-sm hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
           <span>
-            <div class="font-mono text-[9px] tracking-[.2em] text-muted mb-1">平日 8:30–18:00 / 土日祝休</div>
+            <div class="font-mono text-[13px] tracking-[.2em] text-muted mb-1">平日 8:30–18:00 / 土日祝休</div>
             <div class="font-mono text-[18px] md:text-[22px] font-medium">044-333-8412</div>
           </span>
         </a>
-        <p class="font-mono text-[12px] tracking-[.1em] text-muted">※ 営業・勧誘のお電話はお断りしています</p>
+        <p class="font-mono text-[14px] tracking-[.1em] text-muted">※ 営業・勧誘のお電話はお断りしています</p>
       </div>
     </div>
   </div>
