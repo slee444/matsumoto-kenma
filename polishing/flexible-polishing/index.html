@@ -42,23 +42,27 @@
   .sec-ttl{font-size:24px;font-weight:600;line-height:1.4;margin-bottom:20px}
   @media(min-width:768px){.sec-ttl{font-size:28px}}
   .hero-wrap{position:relative;overflow:hidden}
-  .wm{position:absolute;right:-.4em;top:-.12em;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:min(38vw,340px);line-height:1;color:rgba(244,242,237,.045);pointer-events:none;user-select:none;white-space:nowrap;z-index:0}
-  .icon-badge{width:64px;height:64px;border-radius:9999px;border:1.5px solid rgba(244,242,237,.35);display:grid;place-items:center;font-size:26px;color:#F4F2ED;flex-shrink:0}
-  .card2{position:relative;border:1px solid rgba(14,14,16,.1);background:#fff;padding:30px 24px 26px;border-top:3px solid #1B3A6B}
-  .card2.alt{border-top-color:#2E5BA6}
-  .card2 .idx{font-family:'JetBrains Mono',monospace;font-size:11px;color:#8a8a86;letter-spacing:.15em;margin-bottom:14px}
+  .rows{border-top:1px solid #CFC9BB}
+  .rows>div{padding:18px 0;border-bottom:1px solid #CFC9BB}
+  .rows dt{font-size:17px;font-weight:600;line-height:1.6;margin-bottom:4px}
+  .rows dd{font-size:16px;line-height:1.9;color:#1A1A1E}
+  @media(min-width:768px){.rows>div{display:grid;grid-template-columns:270px 1fr;gap:28px;padding:20px 0}.rows dt{margin-bottom:0}}
+  .plain>div+div{margin-top:26px}
+  .plain h3{font-size:18px;font-weight:600;line-height:1.6;margin-bottom:4px}
+  .plain p{font-size:16px;line-height:1.9;color:#1A1A1E}
   .spec-box{background:#E9E6DE;border-radius:4px;padding:4px 28px}
   .spec-box div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(14,14,16,.08)}
+  @media(max-width:767px){.spec-box{padding:4px 0}.spec-box div{grid-template-columns:88px 1fr}}
   .spec-box div:last-child{border-bottom:none}
-  .spec-box dt{font-size:13px;color:#4A4A47}
-  .spec-box dd{font-size:14px}
+  .spec-box dt{font-size:15px;color:#4A4A47}
+  .spec-box dd{font-size:16px}
   .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .tag-pill{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;border:1px solid rgba(14,14,16,.15);padding:6px 12px;border-radius:2px;color:#4A4A47}
+  .tag-pill{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.04em;border:1px solid rgba(14,14,16,.15);padding:6px 12px;border-radius:2px;color:#4A4A47}
   .step2{position:relative;padding:6px 0 30px 32px;border-left:2px solid #D9D4C8}
   .step2:last-child{border-left:2px solid transparent;padding-bottom:2px}
   .step2::before{content:'';position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#1B3A6B}
   .step2.alt::before{background:#2E5BA6}
-  .step2 .pnum{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8a8a86;margin-bottom:4px}
+  .step2 .pnum{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#8a8a86;margin-bottom:4px}
   .faq2{display:grid;grid-template-columns:36px 1fr;gap:16px;padding:22px 0;border-top:1px solid #D9D4C8}
   .faq2:last-child{border-bottom:1px solid #D9D4C8}
   .faq2 .qa{font-family:'Noto Sans JP',sans-serif;font-size:22px;font-weight:600;line-height:1}
@@ -69,7 +73,7 @@
   .note-list{border-left:2px solid #0E0E10}
   .note-list li{list-style:none;padding:18px 0 18px 22px;border-bottom:1px solid #D9D4C8}
   .note-list li:last-child{border-bottom:none}
-  .note-list .note-ttl{font-weight:600;font-size:14px;margin-bottom:6px}
+  .note-list .note-ttl{font-weight:600;font-size:17px;margin-bottom:6px}
 
   .wrap{max-width:1360px;margin:0 auto;padding:0 20px}
   @media(min-width:768px){.wrap{padding:0 40px}}
@@ -312,12 +316,12 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     </a>
 
     <!-- Desktop menu — hidden below md -->
-    <div class="hidden md:flex gap-[2px] items-center">
-      <a href="../../#home" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">ホーム</a>
+    <div class="hidden lg:flex gap-[2px] items-center">
+      <a href="../../#home" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">ホーム</a>
 
       <!-- 金属研磨技術 メガメニュー -->
       <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
+        <button class="mega-btn flex items-center gap-1 px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
           金属研磨技術
           <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
         </button>
@@ -344,89 +348,26 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
         </div>
       </div>
 
-      <a href="../../#works" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">加工実績</a>
+      <a href="../../#works" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">加工実績</a>
 
-      <!-- Web集客・AI活用支援 メガメニュー -->
-      <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
-          Web集客・AI活用支援
-          <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="mega-panel fixed left-1/2 -translate-x-1/2 top-[72px] mt-2 w-[860px] max-w-[92vw] bg-navy text-paper rounded-sm shadow-[0_24px_48px_-12px_rgba(0,0,0,.35)] p-7 opacity-0 invisible translate-y-1 transition-all duration-150">
-          <div class="mb-6 pb-5 border-b border-paper/10 flex items-center justify-between">
-            <a href="../../web-ai/" class="font-serif text-[13px] font-semibold hover:text-paper hover:underline underline-offset-4 transition-colors">Web集客・AI活用支援 トップ →</a>
-            <a href="../../web-ai/case/" class="font-serif text-[13px] font-semibold hover:text-paper hover:underline underline-offset-4 transition-colors">実績・事例 →</a>
-          </div>
-          <div class="grid grid-cols-4 gap-8">
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">戦略・コンサルティング</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">デジタルマーケティングコンサルティング</a></li>
-                <li><a href="../../web-ai/btob-marketing/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">BtoBマーケティング支援</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">集客・改善</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/seo-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">SEOコンサルティング</a></li>
-                <li><a href="../../web-ai/ad-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">Web広告コンサルティング</a></li>
-                <li><a href="../../web-ai/cro-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">CVR改善／CROコンサルティング</a></li>
-                <li><a href="../../web-ai/llmo-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">LLMOコンサルティング</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">制作</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/website/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">サイト制作</a></li>
-                <li><a href="../../web-ai/lp/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">LP制作</a></li>
-                <li><a href="../../web-ai/seo-writing/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">SEO/LLMO記事制作代行</a></li>
-                <li><a href="../../web-ai/case-interview/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">事例インタビュー記事制作</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">AI活用支援</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/ai-katsuyo/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">AI活用支援（業務効率化・自動化）</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="../../column/" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">コラム</a>
 
-      <!-- コラム メガメニュー -->
-      <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
-          コラム
-          <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="mega-panel absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[320px] bg-navy text-paper rounded-sm shadow-[0_24px_48px_-12px_rgba(0,0,0,.35)] p-2 opacity-0 invisible translate-y-1 transition-all duration-150">
-          <a href="../../column/" class="block px-4 py-3 rounded-sm hover:bg-paper/10 transition-colors">
-            <div class="font-serif text-[14px] font-medium">研磨・金属加工コラム</div>
-            <div class="font-mono text-[11px] text-muted-ink mt-1">工法・材料別の技術記事</div>
-          </a>
-          <a href="../../web-ai/column/" class="block px-4 py-3 rounded-sm hover:bg-paper/10 transition-colors">
-            <div class="font-serif text-[14px] font-medium">Web集客・AI活用支援コラム</div>
-            <div class="font-mono text-[11px] text-muted-ink mt-1">製造業のためのWeb集客・AI活用</div>
-          </a>
-        </div>
-      </div>
-
-      <a href="../../company/" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">会社情報</a>
+      <a href="../../company/" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">会社情報</a>
     </div>
 
     <!-- CTA -->
     <div class="flex gap-2 md:gap-[10px] items-center">
       <!-- Phone — hidden below md -->
-      <a href="tel:0443338412" class="hidden md:flex items-center gap-[10px] px-[18px] py-[9px] rounded-sm border border-ink hover:bg-ink hover:text-paper transition-all">
+      <a href="tel:0443338412" class="hidden xl:flex items-center gap-[10px] px-[18px] whitespace-nowrap py-[9px] rounded-sm border border-ink hover:bg-ink hover:text-paper transition-all">
         <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
         <span>
-          <div class="font-mono text-[9px] tracking-[.12em] opacity-60 font-normal">平日 8:30–18:00 / 土日祝休</div>
-          <div class="font-mono text-[12px] font-semibold">044-333-8412</div>
+          <div class="font-mono text-[11px] tracking-[.04em] opacity-80 font-normal">平日 8:30–18:00 / 土日祝休</div>
+          <div class="font-mono text-[14px] font-semibold">044-333-8412</div>
         </span>
       </a>
-      <a href="../../contact/" class="inline-flex items-center gap-[10px] px-3 py-2 md:px-[18px] md:py-[11px] rounded-sm text-[11px] md:text-[13px] font-semibold tracking-[.06em] bg-ink text-paper hover:bg-accent transition-all">お問い合わせ →</a>
+      <a href="../../contact/" class="inline-flex items-center gap-[10px] whitespace-nowrap px-3 py-2 md:px-[18px] md:py-[11px] rounded-sm text-[11px] md:text-[13px] font-semibold tracking-[.06em] bg-ink text-paper hover:bg-accent transition-all">お問い合わせ →</a>
       <!-- Burger — shown below md -->
-      <button class="flex md:hidden w-10 h-10 border border-ink rounded-sm items-center justify-center bg-paper" id="burgerBtn" aria-label="menu">
+      <button class="flex lg:hidden w-10 h-10 border border-ink rounded-sm items-center justify-center bg-paper" id="burgerBtn" aria-label="menu">
         <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -467,44 +408,7 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
 
   <a href="../../#works" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">加工実績</a>
 
-  <details class="drawer-acc border-b border-paper/[.08]">
-    <summary class="font-serif text-[17px] font-medium py-3 flex items-center justify-between cursor-pointer list-none">
-      Web集客・AI活用支援
-      <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6] drawer-acc-icon transition-transform shrink-0" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="pb-4 flex flex-col gap-1">
-      <div class="flex items-center justify-between mb-1 pb-2.5 border-b border-paper/[.08]">
-        <a href="../../web-ai/" data-close class="text-[13px] font-semibold text-paper">Web集客・AI活用支援 トップ →</a>
-        <a href="../../web-ai/case/" data-close class="text-[13px] font-semibold text-paper">実績・事例 →</a>
-      </div>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-2 mb-1">戦略・コンサルティング</div>
-      <a href="../../web-ai/consulting/" data-close class="text-[13px] py-1.5 opacity-85">デジタルマーケティングコンサルティング</a>
-      <a href="../../web-ai/btob-marketing/" data-close class="text-[13px] py-1.5 opacity-85">BtoBマーケティング支援</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">集客・改善</div>
-      <a href="../../web-ai/seo-consulting/" data-close class="text-[13px] py-1.5 opacity-85">SEOコンサルティング</a>
-      <a href="../../web-ai/ad-consulting/" data-close class="text-[13px] py-1.5 opacity-85">Web広告コンサルティング</a>
-      <a href="../../web-ai/cro-consulting/" data-close class="text-[13px] py-1.5 opacity-85">CVR改善／CROコンサルティング</a>
-      <a href="../../web-ai/llmo-consulting/" data-close class="text-[13px] py-1.5 opacity-85">LLMOコンサルティング</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">制作</div>
-      <a href="../../web-ai/website/" data-close class="text-[13px] py-1.5 opacity-85">サイト制作</a>
-      <a href="../../web-ai/lp/" data-close class="text-[13px] py-1.5 opacity-85">LP制作</a>
-      <a href="../../web-ai/seo-writing/" data-close class="text-[13px] py-1.5 opacity-85">SEO/LLMO記事制作代行</a>
-      <a href="../../web-ai/case-interview/" data-close class="text-[13px] py-1.5 opacity-85">事例インタビュー記事制作</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">AI活用支援</div>
-      <a href="../../web-ai/ai-katsuyo/" data-close class="text-[13px] py-1.5 opacity-85">AI活用支援（業務効率化・自動化）</a>
-    </div>
-  </details>
-
-  <details class="drawer-acc border-b border-paper/[.08]">
-    <summary class="font-serif text-[17px] font-medium py-3 flex items-center justify-between cursor-pointer list-none">
-      コラム
-      <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6] drawer-acc-icon transition-transform shrink-0" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="pb-4 flex flex-col gap-1">
-      <a href="../../column/" data-close class="text-[13px] py-2 opacity-85">研磨・金属加工コラム</a>
-      <a href="../../web-ai/column/" data-close class="text-[13px] py-2 opacity-85">Web集客・AI活用支援コラム</a>
-    </div>
-  </details>
+  <a href="../../column/" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">コラム</a>
 
   <a href="../../company/" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">会社情報</a>
   </div>
@@ -516,25 +420,23 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
 <main class="pt-[60px]">
 
   <section class="hero-wrap py-14 md:py-20 bg-navy text-paper">
-    <div class="wm" aria-hidden="true">04</div>
     <div class="pwrap relative">
-      <p class="font-mono text-[11px] tracking-[.2em] text-muted-ink mb-6">
+      <p class="font-mono text-[13px] tracking-[.2em] text-muted-ink mb-6">
         <a href="../../" class="hover:text-paper transition-colors">ホーム</a>
         <span class="mx-2 opacity-40">/</span>
         <a href="../" class="hover:text-paper transition-colors">金属研磨技術</a>
         <span class="mx-2 opacity-40">/</span>フレキ研磨／曲面研磨
       </p>
       <div class="flex items-center gap-4 mb-5">
-        <div class="icon-badge">◇</div>
         <div>
-          <div class="font-mono text-[11px] tracking-[.18em] text-paper/70 mb-1">複雑形状への手作業</div>
+          <div class="font-mono text-[13px] tracking-[.18em] text-paper/70 mb-1">複雑形状への手作業</div>
           <h1 class="font-semibold leading-[1.3]" style="font-size:clamp(26px,4.2vw,42px)">フレキ研磨／曲面研磨</h1>
         </div>
       </div>
-      <p class="text-[14px] md:text-[15px] text-paper/85 leading-[1.9] max-w-[600px]">機械研磨では届きにくい曲面・R形状・段差部を、職人が手作業で均一に仕上げます。タービンブレードのような複雑形状の鏡面仕上げにも対応しています。</p>
+      <p class="text-[16px] text-paper/85 leading-[1.9] max-w-[600px]">機械研磨では届きにくい曲面・R形状・段差部を、職人が手作業で均一に仕上げます。タービンブレードのような複雑形状の鏡面仕上げにも対応しています。</p>
       <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-paper text-ink hover:bg-white hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
-        <a href="#flow" class="inline-flex items-center justify-center gap-[10px] px-6 py-3.5 rounded-sm text-[14px] font-semibold tracking-[.06em] border border-paper/40 hover:bg-paper/10 transition-all">ご依頼の流れを見る</a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] bg-paper text-ink hover:bg-white hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
+        <a href="#flow" class="inline-flex items-center justify-center gap-[10px] px-6 py-3.5 rounded-sm text-[16px] font-semibold tracking-[.06em] border border-paper/40 hover:bg-paper/10 transition-all">ご依頼の流れを見る</a>
       </div>
     </div>
   </section>
@@ -544,68 +446,40 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     <div class="pwrap max-w-[760px]">
       <h2 class="sec-ttl">フレキ研磨とは</h2>
       <p class="text-[17px] md:text-[19px] font-semibold text-ink leading-[1.7] mb-5">機械が届かない場所を、手が届く仕事にする。</p>
-      <p class="text-[14px] md:text-[15px] leading-[2] text-ink-2 mb-4">置いて使うタイプの研磨機は、平らな面や単純な曲面は得意ですが、複雑なカーブや球面、段差の入り組んだ場所はうまく磨けないことがあります。フレキ研磨は、部品の形に合わせて、職人が手作業で磨いていく方法です。</p>
-      <p class="text-[14px] md:text-[15px] leading-[2] text-ink-2">タービンブレードのように複雑に曲がった部品でも、形を崩さずに鏡面まで仕上げられます。図面のない一点ものの補修や再仕上げの相談が多いのも、この工法ならではです。</p>
+      <p class="text-[16px] leading-[2] text-ink-2 mb-4">置いて使うタイプの研磨機は、平らな面や単純な曲面は得意ですが、複雑なカーブや球面、段差の入り組んだ場所はうまく磨けないことがあります。フレキ研磨は、部品の形に合わせて、職人が手作業で磨いていく方法です。</p>
+      <p class="text-[16px] leading-[2] text-ink-2">タービンブレードのように複雑に曲がった部品でも、形を崩さずに鏡面まで仕上げられます。図面のない一点ものの補修や再仕上げの相談が多いのも、この工法ならではです。</p>
     </div>
   </section>
 <section class="py-14 md:py-20 bg-paper-2">
     <div class="pwrap">
-      <h2 class="sec-ttl">松本研磨工業のフレキ研磨が選ばれる理由</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="card2">
-          <div class="idx">01</div>
-          <div class="font-semibold text-[16px] mb-2">複雑形状の実績</div>
-          <p class="text-[13px] leading-[1.9] text-muted">タービンブレードなど、三次曲面を持つ部品の鏡面仕上げの実績があります。</p>
-        </div>
-        <div class="card2 alt">
-          <div class="idx">02</div>
-          <div class="font-semibold text-[16px] mb-2">図面がない補修にも対応</div>
-          <p class="text-[13px] leading-[1.9] text-muted">現物や写真をもとに、図面のない一点ものの補修・再仕上げにも対応します。</p>
-        </div>
-        <div class="card2 alt">
-          <div class="idx">03</div>
-          <div class="font-semibold text-[16px] mb-2">試作1点からご相談可能</div>
-          <p class="text-[13px] leading-[1.9] text-muted">量産前提でなくても、1点からのご依頼を承っています。</p>
-        </div>
-        <div class="card2">
-          <div class="idx">04</div>
-          <div class="font-semibold text-[16px] mb-2">幅広い材質に対応</div>
-          <p class="text-[13px] leading-[1.9] text-muted">ステンレス・アルミ・真鍮・鉄・銅・チタンまで対応します。</p>
-        </div>
-      </div>
+      <h2 class="sec-ttl">当社のフレキ研磨について</h2>
+      <dl class="rows">
+        <div><dt>複雑形状の実績</dt><dd>タービンブレードなど、三次曲面を持つ部品の鏡面仕上げの実績があります。</dd></div>
+        <div><dt>図面がない補修にも対応</dt><dd>現物や写真をもとに、図面のない一点ものの補修・再仕上げにも対応します。</dd></div>
+        <div><dt>試作1点からご相談可能</dt><dd>量産前提でなくても、1点からのご依頼を承っています。</dd></div>
+        <div><dt>幅広い材質に対応</dt><dd>ステンレス・アルミ・真鍮・鉄・銅・チタンまで対応します。</dd></div>
+      </dl>
     </div>
   </section>
   <section class="py-10 md:py-12 bg-paper-2 border-y border-line-light text-center">
     <div class="pwrap">
-      <p class="text-ink text-[15px] md:text-[16px] font-semibold mb-5">松本研磨工業に、まずは気軽にご相談ください。</p>
+      <p class="text-ink text-[16px] font-semibold mb-5">松本研磨工業に、まずは気軽にご相談ください。</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div>
     </div>
   </section>
 <section class="py-14 md:py-20">
     <div class="pwrap">
-      <h2 class="sec-ttl">フレキ研磨で解決できること</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <div class="card2">
-          <div class="idx">01</div>
-          <div class="font-semibold text-[16px] mb-2">複雑形状でも均一な仕上がり</div>
-          <p class="text-[13px] leading-[1.9] text-muted">R形状・球面・段差部など、機械が届きにくい箇所も均一に磨き上げます。</p>
-        </div>
-        <div class="card2 alt">
-          <div class="idx">02</div>
-          <div class="font-semibold text-[16px] mb-2">形状を崩さず鏡面まで対応</div>
-          <p class="text-[13px] leading-[1.9] text-muted">元の形状・寸法を保ったまま、必要に応じて鏡面仕上げまで仕上げます。</p>
-        </div>
-        <div class="card2">
-          <div class="idx">03</div>
-          <div class="font-semibold text-[16px] mb-2">補修・再仕上げにも対応</div>
-          <p class="text-[13px] leading-[1.9] text-muted">図面がない一点ものの補修・再仕上げのご相談も、現物を見ながら対応します。</p>
-        </div>
+      <h2 class="sec-ttl">フレキ研磨をすると変わること</h2>
+      <div class="plain">
+        <div><h3>複雑形状でも均一な仕上がり</h3><p>R形状・球面・段差部など、機械が届きにくい箇所も均一に磨き上げます。</p></div>
+        <div><h3>形状を崩さず鏡面まで対応</h3><p>元の形状・寸法を保ったまま、必要に応じて鏡面仕上げまで仕上げます。</p></div>
+        <div><h3>補修・再仕上げにも対応</h3><p>図面がない一点ものの補修・再仕上げのご相談も、現物を見ながら対応します。</p></div>
       </div>
     </div>
   </section>
@@ -628,12 +502,12 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   </section>
   <section class="py-10 md:py-12 bg-paper-2 border-y border-line-light text-center">
     <div class="pwrap">
-      <p class="text-ink text-[15px] md:text-[16px] font-semibold mb-5">図面がなくても、現物や写真からお見積りします。</p>
+      <p class="text-ink text-[16px] font-semibold mb-5">図面がなくても、現物や写真からお見積りします。</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div>
     </div>
@@ -643,28 +517,28 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
       <h2 class="sec-ttl">フレキ研磨のご依頼の流れ</h2>
       <div class="step2">
         <div class="pnum">01</div>
-        <div class="font-medium text-[15px] mb-1">お問い合わせ・ご相談</div>
-        <p class="text-[13px] leading-[1.9] text-muted">電話・お問い合わせフォームからご連絡ください。図面がなくても構いません。</p>
+        <div class="font-medium text-[16px] mb-1">お問い合わせ・ご相談</div>
+        <p class="text-[16px] leading-[1.9] text-muted">電話・お問い合わせフォームからご連絡ください。図面がなくても構いません。</p>
       </div>
       <div class="step2 alt">
         <div class="pnum">02</div>
-        <div class="font-medium text-[15px] mb-1">現物・写真の確認</div>
-        <p class="text-[13px] leading-[1.9] text-muted">形状や傷の状態を確認し、対応可能な範囲・工法をご提案します。</p>
+        <div class="font-medium text-[16px] mb-1">現物・写真の確認</div>
+        <p class="text-[16px] leading-[1.9] text-muted">形状や傷の状態を確認し、対応可能な範囲・工法をご提案します。</p>
       </div>
       <div class="step2">
         <div class="pnum">03</div>
-        <div class="font-medium text-[15px] mb-1">お見積り</div>
-        <p class="text-[13px] leading-[1.9] text-muted">内容によっては最短即日でご回答します。</p>
+        <div class="font-medium text-[16px] mb-1">お見積り</div>
+        <p class="text-[16px] leading-[1.9] text-muted">内容によっては最短即日でご回答します。</p>
       </div>
       <div class="step2 alt">
         <div class="pnum">04</div>
-        <div class="font-medium text-[15px] mb-1">加工</div>
-        <p class="text-[13px] leading-[1.9] text-muted">形状に合わせて、職人が手作業で仕上げます。</p>
+        <div class="font-medium text-[16px] mb-1">加工</div>
+        <p class="text-[16px] leading-[1.9] text-muted">形状に合わせて、職人が手作業で仕上げます。</p>
       </div>
       <div class="step2">
         <div class="pnum">05</div>
-        <div class="font-medium text-[15px] mb-1">検品・納品</div>
-        <p class="text-[13px] leading-[1.9] text-muted">形状・仕上がりを確認のうえ、発送またはお引き渡しします。</p>
+        <div class="font-medium text-[16px] mb-1">検品・納品</div>
+        <p class="text-[16px] leading-[1.9] text-muted">形状・仕上がりを確認のうえ、発送またはお引き渡しします。</p>
       </div>
     </div>
   </section>
@@ -672,31 +546,31 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
   <section class="py-14 md:py-20 bg-paper-2">
     <div class="pwrap max-w-[760px]">
       <h2 class="sec-ttl">フレキ研磨の注意点</h2>
-      <p class="text-[14px] leading-[2] text-ink-2 mb-8">手作業ならではの良さがある一方、知っておいていただきたい点もあります。</p>
+      <p class="text-[16px] leading-[2] text-ink-2 mb-8">手作業ならではの良さがある一方、知っておいていただきたい点もあります。</p>
       <ul class="note-list">
         <li>
           <div class="note-ttl">仕上がりに職人の技術差が出やすい工程です</div>
-          <p class="text-[13px] leading-[1.9] text-muted">機械任せにできない分、仕上がりに差が出やすい作業です。当社では経験のある職人が担当し、安定した仕上がりを心がけています。</p>
+          <p class="text-[16px] leading-[1.9] text-muted">機械任せにできない分、仕上がりに差が出やすい作業です。当社では経験のある職人が担当し、安定した仕上がりを心がけています。</p>
         </li>
         <li>
           <div class="note-ttl">複雑な形状ほど時間がかかります</div>
-          <p class="text-[13px] leading-[1.9] text-muted">曲面や段差が多いほど、少しずつ磨く必要があるため、平面に比べて作業時間がかかります。</p>
+          <p class="text-[16px] leading-[1.9] text-muted">曲面や段差が多いほど、少しずつ磨く必要があるため、平面に比べて作業時間がかかります。</p>
         </li>
         <li>
           <div class="note-ttl">熱による焼けに注意が必要です</div>
-          <p class="text-[13px] leading-[1.9] text-muted">磨くときの摩擦熱で、表面が焼けて変色することがあります。熱がこもらないよう管理しながら作業します。</p>
+          <p class="text-[16px] leading-[1.9] text-muted">磨くときの摩擦熱で、表面が焼けて変色することがあります。熱がこもらないよう管理しながら作業します。</p>
         </li>
       </ul>
     </div>
   </section>
   <section class="py-10 md:py-12 bg-paper-2 border-y border-line-light text-center">
     <div class="pwrap">
-      <p class="text-ink text-[15px] md:text-[16px] font-semibold mb-5">気になる点があれば、お気軽にお尋ねください。</p>
+      <p class="text-ink text-[16px] font-semibold mb-5">気になる点があれば、お気軽にお尋ねください。</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div>
     </div>
@@ -707,29 +581,29 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">図面がない古い部品の補修も依頼できますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">できます。現物をお預かりして、元の形状を確認しながら仕上げます。松本研磨工業では図面のない一点ものの相談を数多くいただいています。</p>
+          <div class="font-medium text-[16px] mb-2">図面がない古い部品の補修も依頼できますか？</div>
+          <p class="text-[16px] leading-[1.9] text-muted">できます。現物をお預かりして、元の形状を確認しながら仕上げます。松本研磨工業では図面のない一点ものの相談を数多くいただいています。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">一部分だけ傷んでいる場合、部分補修はできますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">対応できます。周囲との仕上がりの差が目立たないよう、境目を意識しながら職人が手作業で仕上げます。</p>
+          <div class="font-medium text-[16px] mb-2">一部分だけ傷んでいる場合、部分補修はできますか？</div>
+          <p class="text-[16px] leading-[1.9] text-muted">対応できます。周囲との仕上がりの差が目立たないよう、境目を意識しながら職人が手作業で仕上げます。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">どんな素材でも対応できますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">ステンレス・アルミ・真鍮・鉄・銅・チタンなど、幅広い金属に対応しています。迷う場合は現物か写真をお送りいただければ、当社で確認します。</p>
+          <div class="font-medium text-[16px] mb-2">どんな素材でも対応できますか？</div>
+          <p class="text-[16px] leading-[1.9] text-muted">ステンレス・アルミ・真鍮・鉄・銅・チタンなど、幅広い金属に対応しています。迷う場合は現物か写真をお送りいただければ、当社で確認します。</p>
         </div>
       </div>
       <div class="faq2">
         <div class="qa q">Q</div>
         <div>
-          <div class="font-medium text-[14px] mb-2">見積りだけでもお願いできますか？</div>
-          <p class="text-[13px] leading-[1.9] text-muted">もちろんです。見積りは無料です。図面がなくてもかまいませんので、まずはお気軽にご相談ください。</p>
+          <div class="font-medium text-[16px] mb-2">見積りだけでもお願いできますか？</div>
+          <p class="text-[16px] leading-[1.9] text-muted">もちろんです。見積りは無料です。図面がなくてもかまいませんので、まずはお気軽にご相談ください。</p>
         </div>
       </div>
     </div>
@@ -739,10 +613,10 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     <div class="pwrap">
       <p class="sec-ttl">まずは、現物や写真から<br/>ご相談ください。</p>
       <div class="mt-6"><div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[14px] md:text-[15px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
+        <a href="../../contact/" class="inline-flex items-center justify-center gap-3 px-7 py-4 md:px-8 rounded-sm font-semibold tracking-[.08em] text-[16px] bg-ink text-paper hover:bg-accent hover:-translate-y-px transition-all">見積を相談する <span>→</span></a>
         <a href="tel:0443338412" class="inline-flex items-center justify-center gap-3 px-5 py-3 border border-ink rounded-sm text-ink hover:bg-ink hover:text-paper transition-all">
           <svg class="w-5 h-5 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[9px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
+          <span class="text-left leading-tight"><span class="block font-mono text-[16px] font-medium">044-333-8412</span><span class="block font-mono text-[13px] tracking-[.12em] opacity-70">平日 8:30–18:00 / 土日祝休</span></span>
         </a>
       </div></div>
     </div>

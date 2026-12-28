@@ -44,17 +44,21 @@
 
   /* Hero */
   .hero-wrap{position:relative;overflow:hidden}
-  .wm{position:absolute;right:-.4em;top:-.12em;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:min(38vw,340px);line-height:1;color:rgba(244,242,237,.045);pointer-events:none;user-select:none;white-space:nowrap;z-index:0}
-  .icon-badge{width:64px;height:64px;border-radius:9999px;border:1.5px solid rgba(244,242,237,.35);display:grid;place-items:center;font-size:26px;color:#F4F2ED;flex-shrink:0}
 
-  /* Cards with accent bar */
-  .card2{position:relative;border:1px solid rgba(14,14,16,.1);background:#fff;padding:30px 24px 26px;border-top:3px solid #1B3A6B}
-  .card2.alt{border-top-color:#2E5BA6}
-  .card2 .idx{font-family:'JetBrains Mono',monospace;font-size:11px;color:#8a8a86;letter-spacing:.15em;margin-bottom:14px}
+  /* 見出しと説明の一覧 */
+  .rows{border-top:1px solid #CFC9BB}
+  .rows>div{padding:18px 0;border-bottom:1px solid #CFC9BB}
+  .rows dt{font-size:17px;font-weight:600;line-height:1.6;margin-bottom:4px}
+  .rows dd{font-size:16px;line-height:1.9;color:#1A1A1E}
+  @media(min-width:768px){.rows>div{display:grid;grid-template-columns:270px 1fr;gap:28px;padding:20px 0}.rows dt{margin-bottom:0}}
+  .plain>div+div{margin-top:26px}
+  .plain h3{font-size:18px;font-weight:600;line-height:1.6;margin-bottom:4px}
+  .plain p{font-size:16px;line-height:1.9;color:#1A1A1E}
 
   /* Spec box */
   .spec-box{background:#E9E6DE;border-radius:4px;padding:4px 28px}
   .spec-box div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(14,14,16,.08)}
+  @media(max-width:767px){.spec-box{padding:4px 0}.spec-box div{grid-template-columns:88px 1fr}}
   .spec-box div:last-child{border-bottom:none}
   .spec-box dt{font-size:13px;color:#4A4A47}
   .spec-box dd{font-size:14px}
@@ -340,12 +344,12 @@ main .sec-ttl{font-size:26px}
     </a>
 
     <!-- Desktop menu — hidden below md -->
-    <div class="hidden md:flex gap-[2px] items-center">
-      <a href="../../#home" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">ホーム</a>
+    <div class="hidden lg:flex gap-[2px] items-center">
+      <a href="../../#home" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">ホーム</a>
 
       <!-- 金属研磨技術 メガメニュー -->
       <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
+        <button class="mega-btn flex items-center gap-1 px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
           金属研磨技術
           <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
         </button>
@@ -372,89 +376,26 @@ main .sec-ttl{font-size:26px}
         </div>
       </div>
 
-      <a href="../../#works" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">加工実績</a>
+      <a href="../../#works" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">加工実績</a>
 
-      <!-- Web集客・AI活用支援 メガメニュー -->
-      <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
-          Web集客・AI活用支援
-          <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="mega-panel fixed left-1/2 -translate-x-1/2 top-[72px] mt-2 w-[860px] max-w-[92vw] bg-navy text-paper rounded-sm shadow-[0_24px_48px_-12px_rgba(0,0,0,.35)] p-7 opacity-0 invisible translate-y-1 transition-all duration-150">
-          <div class="mb-6 pb-5 border-b border-paper/10 flex items-center justify-between">
-            <a href="../../web-ai/" class="font-serif text-[13px] font-semibold hover:text-paper hover:underline underline-offset-4 transition-colors">Web集客・AI活用支援 トップ →</a>
-            <a href="../../web-ai/case/" class="font-serif text-[13px] font-semibold hover:text-paper hover:underline underline-offset-4 transition-colors">実績・事例 →</a>
-          </div>
-          <div class="grid grid-cols-4 gap-8">
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">戦略・コンサルティング</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">デジタルマーケティングコンサルティング</a></li>
-                <li><a href="../../web-ai/btob-marketing/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">BtoBマーケティング支援</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">集客・改善</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/seo-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">SEOコンサルティング</a></li>
-                <li><a href="../../web-ai/ad-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">Web広告コンサルティング</a></li>
-                <li><a href="../../web-ai/cro-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">CVR改善／CROコンサルティング</a></li>
-                <li><a href="../../web-ai/llmo-consulting/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">LLMOコンサルティング</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">制作</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/website/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">サイト制作</a></li>
-                <li><a href="../../web-ai/lp/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">LP制作</a></li>
-                <li><a href="../../web-ai/seo-writing/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">SEO/LLMO記事制作代行</a></li>
-                <li><a href="../../web-ai/case-interview/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">事例インタビュー記事制作</a></li>
-              </ul>
-            </div>
-            <div>
-              <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mb-3">AI活用支援</div>
-              <ul class="space-y-2">
-                <li><a href="../../web-ai/ai-katsuyo/" class="font-serif text-[13px] hover:text-paper hover:underline underline-offset-4 transition-colors">AI活用支援（業務効率化・自動化）</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a href="../../column/" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">コラム</a>
 
-      <!-- コラム メガメニュー -->
-      <div class="mega relative">
-        <button class="mega-btn flex items-center gap-1 px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors" aria-expanded="false">
-          コラム
-          <svg class="w-3 h-3 stroke-current fill-none stroke-[2] mega-caret transition-transform" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="mega-panel absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[320px] bg-navy text-paper rounded-sm shadow-[0_24px_48px_-12px_rgba(0,0,0,.35)] p-2 opacity-0 invisible translate-y-1 transition-all duration-150">
-          <a href="../../column/" class="block px-4 py-3 rounded-sm hover:bg-paper/10 transition-colors">
-            <div class="font-serif text-[14px] font-medium">研磨・金属加工コラム</div>
-            <div class="font-mono text-[11px] text-muted-ink mt-1">工法・材料別の技術記事</div>
-          </a>
-          <a href="../../web-ai/column/" class="block px-4 py-3 rounded-sm hover:bg-paper/10 transition-colors">
-            <div class="font-serif text-[14px] font-medium">Web集客・AI活用支援コラム</div>
-            <div class="font-mono text-[11px] text-muted-ink mt-1">製造業のためのWeb集客・AI活用</div>
-          </a>
-        </div>
-      </div>
-
-      <a href="../../company/" class="menu-link relative px-4 py-[10px] text-[13px] font-medium tracking-[.06em] hover:text-accent transition-colors">会社情報</a>
+      <a href="../../company/" class="menu-link relative px-[10px] xl:px-4 py-[10px] text-[13px] xl:text-[14px] whitespace-nowrap font-medium tracking-[.06em] hover:text-accent transition-colors">会社情報</a>
     </div>
 
     <!-- CTA -->
     <div class="flex gap-2 md:gap-[10px] items-center">
       <!-- Phone — hidden below md -->
-      <a href="tel:0443338412" class="hidden md:flex items-center gap-[10px] px-[18px] py-[9px] rounded-sm border border-ink hover:bg-ink hover:text-paper transition-all">
+      <a href="tel:0443338412" class="hidden xl:flex items-center gap-[10px] px-[18px] whitespace-nowrap py-[9px] rounded-sm border border-ink hover:bg-ink hover:text-paper transition-all">
         <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
         <span>
-          <div class="font-mono text-[9px] tracking-[.12em] opacity-60 font-normal">平日 8:30–18:00 / 土日祝休</div>
-          <div class="font-mono text-[12px] font-semibold">044-333-8412</div>
+          <div class="font-mono text-[11px] tracking-[.04em] opacity-80 font-normal">平日 8:30–18:00 / 土日祝休</div>
+          <div class="font-mono text-[14px] font-semibold">044-333-8412</div>
         </span>
       </a>
-      <a href="../../contact/" class="inline-flex items-center gap-[10px] px-3 py-2 md:px-[18px] md:py-[11px] rounded-sm text-[11px] md:text-[13px] font-semibold tracking-[.06em] bg-ink text-paper hover:bg-accent transition-all">お問い合わせ →</a>
+      <a href="../../contact/" class="inline-flex items-center gap-[10px] whitespace-nowrap px-3 py-2 md:px-[18px] md:py-[11px] rounded-sm text-[11px] md:text-[13px] font-semibold tracking-[.06em] bg-ink text-paper hover:bg-accent transition-all">お問い合わせ →</a>
       <!-- Burger — shown below md -->
-      <button class="flex md:hidden w-10 h-10 border border-ink rounded-sm items-center justify-center bg-paper" id="burgerBtn" aria-label="menu">
+      <button class="flex lg:hidden w-10 h-10 border border-ink rounded-sm items-center justify-center bg-paper" id="burgerBtn" aria-label="menu">
         <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6]" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -495,44 +436,7 @@ main .sec-ttl{font-size:26px}
 
   <a href="../../#works" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">加工実績</a>
 
-  <details class="drawer-acc border-b border-paper/[.08]">
-    <summary class="font-serif text-[17px] font-medium py-3 flex items-center justify-between cursor-pointer list-none">
-      Web集客・AI活用支援
-      <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6] drawer-acc-icon transition-transform shrink-0" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="pb-4 flex flex-col gap-1">
-      <div class="flex items-center justify-between mb-1 pb-2.5 border-b border-paper/[.08]">
-        <a href="../../web-ai/" data-close class="text-[13px] font-semibold text-paper">Web集客・AI活用支援 トップ →</a>
-        <a href="../../web-ai/case/" data-close class="text-[13px] font-semibold text-paper">実績・事例 →</a>
-      </div>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-2 mb-1">戦略・コンサルティング</div>
-      <a href="../../web-ai/consulting/" data-close class="text-[13px] py-1.5 opacity-85">デジタルマーケティングコンサルティング</a>
-      <a href="../../web-ai/btob-marketing/" data-close class="text-[13px] py-1.5 opacity-85">BtoBマーケティング支援</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">集客・改善</div>
-      <a href="../../web-ai/seo-consulting/" data-close class="text-[13px] py-1.5 opacity-85">SEOコンサルティング</a>
-      <a href="../../web-ai/ad-consulting/" data-close class="text-[13px] py-1.5 opacity-85">Web広告コンサルティング</a>
-      <a href="../../web-ai/cro-consulting/" data-close class="text-[13px] py-1.5 opacity-85">CVR改善／CROコンサルティング</a>
-      <a href="../../web-ai/llmo-consulting/" data-close class="text-[13px] py-1.5 opacity-85">LLMOコンサルティング</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">制作</div>
-      <a href="../../web-ai/website/" data-close class="text-[13px] py-1.5 opacity-85">サイト制作</a>
-      <a href="../../web-ai/lp/" data-close class="text-[13px] py-1.5 opacity-85">LP制作</a>
-      <a href="../../web-ai/seo-writing/" data-close class="text-[13px] py-1.5 opacity-85">SEO/LLMO記事制作代行</a>
-      <a href="../../web-ai/case-interview/" data-close class="text-[13px] py-1.5 opacity-85">事例インタビュー記事制作</a>
-      <div class="font-mono text-[11px] font-semibold tracking-[.18em] text-paper/80 mt-3 mb-1">AI活用支援</div>
-      <a href="../../web-ai/ai-katsuyo/" data-close class="text-[13px] py-1.5 opacity-85">AI活用支援（業務効率化・自動化）</a>
-    </div>
-  </details>
-
-  <details class="drawer-acc border-b border-paper/[.08]">
-    <summary class="font-serif text-[17px] font-medium py-3 flex items-center justify-between cursor-pointer list-none">
-      コラム
-      <svg class="w-4 h-4 stroke-current fill-none stroke-[1.6] drawer-acc-icon transition-transform shrink-0" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
-    </summary>
-    <div class="pb-4 flex flex-col gap-1">
-      <a href="../../column/" data-close class="text-[13px] py-2 opacity-85">研磨・金属加工コラム</a>
-      <a href="../../web-ai/column/" data-close class="text-[13px] py-2 opacity-85">Web集客・AI活用支援コラム</a>
-    </div>
-  </details>
+  <a href="../../column/" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">コラム</a>
 
   <a href="../../company/" data-close class="font-serif text-[17px] font-medium py-3 border-b border-paper/[.08] flex items-center justify-between">会社情報</a>
   </div>
@@ -545,7 +449,6 @@ main .sec-ttl{font-size:26px}
 
   <!-- HERO -->
   <section class="hero-wrap py-14 md:py-20 bg-navy text-paper">
-    <div class="wm" aria-hidden="true">1</div>
     <div class="pwrap relative">
       <p class="font-mono text-[13px] tracking-[.2em] text-muted-ink mb-6">
         <a href="../../" class="hover:text-paper transition-colors">ホーム</a>
@@ -566,28 +469,12 @@ main .sec-ttl{font-size:26px}
   <section class="py-14 md:py-20">
     <div class="pwrap">
       <h2 class="sec-ttl">こんなときにご相談ください</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="card2">
-          <div class="idx">01</div>
-          <div class="font-semibold text-[17px] mb-2">開発中の部品を仕上げたい</div>
-          <p class="text-[16px] leading-[1.9] text-ink-2">切削や板金でできあがった試作部品の、表面の仕上げだけをお受けします。</p>
-        </div>
-        <div class="card2 alt">
-          <div class="idx">02</div>
-          <div class="font-semibold text-[17px] mb-2">展示会や撮影に使う見本を磨きたい</div>
-          <p class="text-[16px] leading-[1.9] text-ink-2">人の目に触れる見本品を、鏡面やヘアラインなど見せたい印象に合わせて仕上げます。</p>
-        </div>
-        <div class="card2">
-          <div class="idx">03</div>
-          <div class="font-semibold text-[17px] mb-2">量産の前に仕上がりを決めたい</div>
-          <p class="text-[16px] leading-[1.9] text-ink-2">まず1個を仕上げて現物で確かめ、量産で使う見本を決めるときにお使いください。</p>
-        </div>
-        <div class="card2 alt">
-          <div class="idx">04</div>
-          <div class="font-semibold text-[17px] mb-2">数が少なくて頼み先が見つからない</div>
-          <p class="text-[16px] leading-[1.9] text-ink-2">1個からお受けしています。まとまった数量になるのを待つ必要はありません。</p>
-        </div>
-      </div>
+      <dl class="rows">
+        <div><dt>開発中の部品を仕上げたい</dt><dd>切削や板金でできあがった試作部品の、表面の仕上げだけをお受けします。</dd></div>
+        <div><dt>展示会や撮影に使う見本を磨きたい</dt><dd>人の目に触れる見本品を、鏡面やヘアラインなど見せたい印象に合わせて仕上げます。</dd></div>
+        <div><dt>量産の前に仕上がりを決めたい</dt><dd>まず1個を仕上げて現物で確かめ、量産で使う見本を決めるときにお使いください。</dd></div>
+        <div><dt>数が少なくて頼み先が見つからない</dt><dd>1個からお受けしています。まとまった数量になるのを待つ必要はありません。</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -668,7 +555,7 @@ main .sec-ttl{font-size:26px}
       <div class="step2 alt">
         <div class="pnum">02</div>
         <div class="font-medium text-[17px] mb-1">図面・写真の確認</div>
-        <p class="text-[16px] leading-[1.9] text-ink-2">図面や写真は、フォーム送信後にメールでお送りください。現物を見て判断することもあります。</p>
+        <p class="text-[16px] leading-[1.9] text-ink-2">図面や写真は、フォームに添付できます。現物を見て判断することもあります。</p>
       </div>
       <div class="step2">
         <div class="pnum">03</div>

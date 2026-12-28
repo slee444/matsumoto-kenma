@@ -3,7 +3,7 @@ import footer
 import illust
 import os, re, json, glob
 
-SERVICE_SHELL = 'polishing/buff-polishing/index.html'   # depth-2 shell (nav links already ../../)
+SERVICE_SHELL = 'tools/service-shell.txt'   # Web集客側のページの殻（研磨ページのメニューとは別。リンクは ../../ から始まる）
 BASE = 'https://matsumoto-kenma.co.jp'
 
 CATEGORIES = [
