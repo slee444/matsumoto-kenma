@@ -87,6 +87,15 @@
   @media(min-width:768px){.check-group{gap:10px 20px}}
   .check-label{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:16px}
   .check-label input{width:16px;height:16px;accent-color:#1B3A6B;cursor:pointer;flex-shrink:0;appearance:auto;-webkit-appearance:auto}
+  .file-box{border:1px solid #BDB7A9;border-radius:2px;background:#fff;padding:18px 20px}
+  .field .file-input{position:absolute;width:1px;height:1px;padding:0;border:0;opacity:0;overflow:hidden}
+  .file-btn{display:inline-block;padding:11px 22px;border:1px solid #0E0E10;border-radius:2px;font-size:16px;font-weight:600;cursor:pointer;background:#fff}
+  .file-btn:hover{background:#0E0E10;color:#F4F2ED}
+  .file-input:focus-visible+.file-btn{outline:3px solid #2E5BA6;outline-offset:2px}
+  .file-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #D9D4C8;font-size:15px;list-style:none}
+  .file-list:not(:empty){margin-top:14px}
+  .file-list span{min-width:0;overflow-wrap:anywhere}
+  .file-list button{flex-shrink:0;padding:6px 12px;border:1px solid #BDB7A9;border-radius:2px;font-size:14px;background:#fff;cursor:pointer}
 
 
 
@@ -484,7 +493,7 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
               <option value="">選択してください</option>
               <option>最短希望（3〜5営業日）</option>
               <option>特急（5営業日）</option>
-              <option>通常（7〜10営業日）</option>
+              <option>通常（5〜7営業日）</option>
               <option>余裕あり（2週間以上）</option>
               <option>未定・相談したい</option>
             </select>
@@ -496,11 +505,16 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
             <textarea name="message" data-label="お問い合わせ内容" required placeholder="加工内容、寸法、仕上げのご要望などをご記入ください。図面がない場合も、わかる範囲でご記入いただければ対応可能です。"></textarea>
           </div>
 
-          <!-- 図面案内 -->
-          <div class="p-4 md:p-5 bg-paper-2 border border-line-light text-[15px] leading-[1.8] text-muted">
-            <div class="text-[15px] font-semibold text-ink mb-1">図面・参考画像について</div>
-            図面（PDF / DXF 等）や参考写真がある場合は、フォーム送信後にメールへの添付にてお送りください。<br/>
-            <span class="font-medium text-ink">送信先：<span id="contactEmail"></span></span>
+          <!-- 図面・写真の添付 -->
+          <div class="field" data-file-field>
+            <label for="fileInput" class="block text-[15px] font-semibold text-ink mb-2">図面・写真の添付<span class="text-[13px] font-normal text-muted ml-2">任意</span></label>
+            <div class="file-box">
+              <input type="file" id="fileInput" multiple data-file-input aria-describedby="fileHelp" accept="image/jpeg,image/png,application/pdf,.pdf,.dxf,.dwg,.step,.stp,.igs,.iges,.stl" class="file-input"/>
+              <label for="fileInput" class="file-btn">ファイルを選ぶ</label>
+              <p id="fileHelp" class="text-[14px] leading-[1.8] text-muted mt-3">PDF・JPEG・PNG・DXF・DWG・STEP・IGES・STL を、5個・合計10MBまで添付できます。スマホで撮った写真でもかまいません。</p>
+              <ul data-file-list class="file-list" aria-live="polite"></ul>
+            </div>
+            <p class="text-[14px] leading-[1.8] text-muted mt-2">添付できないときは、メールでお送りください。<span id="contactEmail"></span></p>
           </div>
 
           <!-- エラー -->
@@ -660,6 +674,6 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     }
   });
 </script>
-<script src="../js/contact-form.js" defer></script>
+<script src="../js/contact-form.js?v=20261228" defer></script>
 </body>
 </html>
