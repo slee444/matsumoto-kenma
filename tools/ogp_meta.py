@@ -1,7 +1,6 @@
 """OGP画像まわりのmetaタグを整える。
 
-- /web-ai/ 配下（マツケンスタジオ）… images/ogp-studio.jpg
-- それ以外（松本研磨工業）………… images/ogp.jpg
+- 全ページ … images/ogp.jpg
 画像は tools/ogp-source.html を Playwright で 1200x630・2倍 で書き出して作る。
 
 使い方: python3 tools/ogp_meta.py   （全ページに反映。何度実行しても同じ結果）
@@ -13,8 +12,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITES = {
     'kenma':  {'img': f'{BASE}/images/ogp.jpg',        'name': '株式会社松本研磨工業',
                'alt': '株式会社松本研磨工業｜神奈川県川崎市の金属研磨'},
-    'studio': {'img': f'{BASE}/images/ogp-studio.jpg', 'name': 'マツケンスタジオ by 松本研磨工業',
-               'alt': 'マツケンスタジオ by 松本研磨工業｜Web集客・AI活用支援'},
 }
 
 def _meta(attr, key, val):
@@ -42,9 +39,6 @@ def apply(html, site):
     anchor = re.search(r'<meta property="og:(?:locale|url)" content="[^"]*">', html)
     return html[:anchor.end()] + ''.join('\n' + t for t in tags) + html[anchor.end():]
 
-def site_of(path):
-    return 'studio' if 'web-ai' in path.relative_to(ROOT).parts else 'kenma'
-
 if __name__ == '__main__':
     n = 0
     for p in sorted(ROOT.rglob('*.html')):
@@ -52,7 +46,7 @@ if __name__ == '__main__':
         if rel[0] in ('node_modules', 'tools', 'skills', 'input', 'output', 'agents', 'memory'):
             continue
         src = p.read_text(encoding='utf-8')
-        out = apply(src, site_of(p))
+        out = apply(src, 'kenma')
         if out != src:
             p.write_text(out, encoding='utf-8'); n += 1
     print(f'updated {n} files')

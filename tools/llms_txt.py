@@ -27,7 +27,7 @@ def subdirs(d, exclude=()):
 
 out = f'''# 株式会社松本研磨工業
 
-> 神奈川県川崎市川崎区の金属研磨工場（1967年創業）。ステンレス・アルミ・真鍮・鉄・銅・チタンなどの金属を、バフ研磨（鏡面仕上げ）・ベルト研磨・ヘアライン仕上げ・フレキ研磨で仕上げています。試作の1個から小量産まで対応し、図面がなくても現物や写真からお見積りできます。Web集客・AI活用支援の事業「マツケンスタジオ」も運営しています。
+> 神奈川県川崎市川崎区の金属研磨工場（1967年創業）。ステンレス・アルミ・真鍮・鉄・銅・チタンなどの金属を、バフ研磨（鏡面仕上げ）・ベルト研磨・ヘアライン仕上げ・フレキ研磨で仕上げています。試作の1個から小量産まで対応し、図面がなくても現物や写真からお見積りできます。
 
 ## 会社の基本情報
 
@@ -37,12 +37,9 @@ out = f'''# 株式会社松本研磨工業
 - 創業: 1967年（設立 1977年6月16日）
 - 対応地域: 全国（川崎・横浜・東京を中心とした関東全域。遠方は宅配便・運送便で受付）
 - 金属研磨のお問い合わせ: {BASE}/contact/
-- Web集客・AI活用支援のお問い合わせ: {BASE}/web-ai/contact/
 '''
 out += section('金属研磨', ['', 'polishing'] + subdirs('polishing'))
 out += section('会社情報・お知らせ', ['company', 'news'])
 out += section('研磨・金属加工コラム', ['column'] + subdirs('column'))
-out += section('Web集客・AI活用支援（マツケンスタジオ）', ['web-ai'] + subdirs('web-ai', exclude=('contact', 'column')) + subdirs('web-ai/website'))
-out += section('Web集客コラム（マツケンスタジオ）', ['web-ai/column'] + subdirs('web-ai/column', exclude=('category',)))
 (ROOT / 'llms.txt').write_text(out, encoding='utf-8')
 print(f'llms.txt: {out.count(chr(10))} lines')

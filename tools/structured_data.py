@@ -1,8 +1,8 @@
 """全ページの構造化データ（JSON-LD）を整える。
 
-- 会社（LocalBusiness）・サイト（WebSite）・マツケンスタジオを @id でつなぎ、全ページに入れる
+- 会社（LocalBusiness）・サイト（WebSite）を @id でつなぎ、全ページに入れる
 - ページの種類に合わせて WebPage / AboutPage / ContactPage / CollectionPage を入れる
-- 研磨技術とWeb集客のサービスページには Service を入れる
+- 研磨技術のサービスページには Service を入れる
 - 画面に「よくある質問」があるのに FAQPage がないページには、画面の内容から作る
 - コラム記事（BlogPosting）の著者・発行元を会社の @id につなぐ
 
@@ -13,7 +13,7 @@ import re, json, html as H, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://matsumoto-kenma.co.jp'
-ORG_ID, SITE_ID, STUDIO_ID = f'{BASE}/#organization', f'{BASE}/#website', f'{BASE}/web-ai/#studio'
+ORG_ID, SITE_ID = f'{BASE}/#organization', f'{BASE}/#website'
 SKIP = ('node_modules', 'tools', 'skills', 'input', 'output', 'agents', 'memory')
 
 ORG = {
@@ -40,26 +40,10 @@ ORG = {
     'knowsAbout': ['金属研磨', 'バフ研磨', '鏡面仕上げ', 'ベルト研磨', 'ヘアライン仕上げ', 'フレキ研磨',
                    'ステンレス研磨', 'アルミ研磨', '真鍮研磨', '曲面研磨'],
     'sameAs': ['https://www.instagram.com/matsu_polish/', 'https://www.youtube.com/channel/UCIGiSzo9TyINLuygAsuP5ew/'],
-    'department': {'@id': STUDIO_ID},
 }
 SITE = {'@type': 'WebSite', '@id': SITE_ID, 'url': f'{BASE}/', 'name': '株式会社松本研磨工業',
         'inLanguage': 'ja', 'publisher': {'@id': ORG_ID}}
-STUDIO = {
-    '@type': 'Organization',
-    '@id': STUDIO_ID,
-    'name': 'マツケンスタジオ',
-    'alternateName': 'マツケンスタジオ by 松本研磨工業',
-    'url': f'{BASE}/web-ai/',
-    'image': f'{BASE}/images/ogp-studio.jpg',
-    'description': '株式会社松本研磨工業が運営する、町工場発のWeb事業。製造業・建設業・工務店・運送業など、現場と技術のある中小企業のホームページ制作・リニューアル、検索対策、Web広告、AI活用をお手伝いします。',
-    'parentOrganization': {'@id': ORG_ID},
-    'sameAs': ['https://www.instagram.com/matsuken_studio/', 'https://page.line.me/115rhdee'],
-    'areaServed': {'@type': 'Country', 'name': '日本'},
-    'knowsAbout': ['ホームページ制作', 'ホームページリニューアル', 'Web集客', 'SEO', 'LLMO', 'サイト制作', 'LP制作', 'Web広告', 'CVR改善', 'BtoBマーケティング', 'AI活用'],
-}
 
-# Service を入れないページ（一覧・事例・問い合わせなど）
-NOT_SERVICE = {'web-ai', 'case', 'column', 'contact'}
 
 
 def url_of(rel):
@@ -106,40 +90,33 @@ def graph_for(rel, s, mods):
     url = url_of(rel)
     parts = rel.parts[:-1]
     top = parts[0] if parts else ''
-    studio = top == 'web-ai'
     title = re.search(r'<title>([^<]*)', s)[1]
     desc = meta(s, 'description')
     h1 = text(re.search(r'<h1\b[^>]*>(.*?)</h1>', s, re.S)[1])
 
     if parts in [('company',)]:
         ptype = 'AboutPage'
-    elif parts in [('contact',), ('web-ai', 'contact')]:
+    elif parts in [('contact',)]:
         ptype = 'ContactPage'
-    elif parts in [('column',), ('news',), ('web-ai', 'column'), ('polishing',)] or parts[:3] == ('web-ai', 'column', 'category'):
+    elif parts in [('column',), ('news',), ('polishing',)]:
         ptype = 'CollectionPage'
     else:
         ptype = 'WebPage'
 
     page = {'@type': ptype, '@id': url + '#webpage', 'url': url, 'name': H.unescape(title),
             'description': desc, 'inLanguage': 'ja', 'isPartOf': {'@id': SITE_ID},
-            'about': {'@id': STUDIO_ID if studio else ORG_ID},
+            'about': {'@id': ORG_ID},
             'primaryImageOfPage': {'@type': 'ImageObject',
-                                   'url': f'{BASE}/images/ogp-studio.jpg' if studio else f'{BASE}/images/ogp.jpg'}}
+                                   'url': f'{BASE}/images/ogp.jpg'}}
     if url in mods:
         page['dateModified'] = mods[url]
-    nodes = [ORG, SITE] + ([STUDIO] if studio else []) + [page]
+    nodes = [ORG, SITE] + [page]
 
     # サービス
     if top == 'polishing' and len(parts) == 2:
         nodes.append({'@type': 'Service', '@id': url + '#service', 'name': h1, 'serviceType': h1,
                       'category': '金属研磨', 'description': desc, 'url': url, 'provider': {'@id': ORG_ID},
                       'areaServed': {'@type': 'Country', 'name': '日本'}})
-        page['mainEntity'] = {'@id': url + '#service'}
-    if studio and len(parts) >= 2 and parts[1] not in NOT_SERVICE:
-        name = H.unescape(title).split('｜')[0]
-        nodes.append({'@type': 'Service', '@id': url + '#service', 'name': name, 'serviceType': name,
-                      'category': 'Web集客・AI活用支援', 'description': desc, 'url': url,
-                      'provider': {'@id': STUDIO_ID}, 'areaServed': {'@type': 'Country', 'name': '日本'}})
         page['mainEntity'] = {'@id': url + '#service'}
 
     # 一覧ページ
@@ -174,7 +151,7 @@ def managed_blocks(rel, s, mods):
     return blocks
 
 
-def fix_existing(s, studio=False):
+def fix_existing(s):
     """前からある JSON-LD を整理する（会社情報の重複を消し、記事の発行元を会社につなぐ）"""
     def repl(m):
         try:
@@ -184,8 +161,6 @@ def fix_existing(s, studio=False):
         t = j.get('@type')
         if t in ('LocalBusiness', 'Organization'):
             return ''  # 会社情報は managed の @graph に一本化
-        if t == 'BlogPosting' and studio:
-            return m[0]  # マツケンスタジオのコラムは、著者＝マツケンスタジオのまま
         if t == 'BlogPosting':
             j['author'] = {'@type': 'Organization', '@id': ORG_ID, 'name': '株式会社松本研磨工業', 'url': f'{BASE}/'}
             j['publisher'] = {'@id': ORG_ID}
@@ -197,7 +172,7 @@ def fix_existing(s, studio=False):
 
 
 def apply(rel, s, mods):
-    s = fix_existing(s, 'web-ai' in rel.parts)
+    s = fix_existing(s)
     lds = ''.join('<script type="application/ld+json" data-sd="managed">\n' +
                   json.dumps(b, ensure_ascii=False, indent=2) + '\n</script>\n'
                   for b in managed_blocks(rel, s, mods))

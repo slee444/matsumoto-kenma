@@ -207,9 +207,7 @@
           window.scrollTo({ top: box.getBoundingClientRect().top + window.scrollY - 100, behavior: 'smooth' });
         })
         .catch(function () {
-          showError(form.dataset.contactForm === 'web'
-            ? '送信できませんでした。お手数ですが、時間をおいてもう一度お試しください。'
-            : '送信できませんでした。お手数ですが、お電話（044-333-8412）かメールでご連絡ください。');
+          showError('送信できませんでした。お手数ですが、お電話（044-333-8412）かメールでご連絡ください。');
           btn.disabled = false;
           if (label) label.textContent = '送信する';
         });
