@@ -415,6 +415,7 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     <li><a href="#ra" class="hover:underline underline-offset-2">Raとは（算術平均粗さ）</a></li>
     <li><a href="#rz" class="hover:underline underline-offset-2">Rzとは（最大高さ粗さ）</a></li>
     <li><a href="#rmax" class="hover:underline underline-offset-2">Rmaxとは</a></li>
+    <li><a href="#old-drawing" class="hover:underline underline-offset-2">図面にRmaxやRzがあるときの確認のしかた</a></li>
     <li><a href="#comparison" class="hover:underline underline-offset-2">Ra・Rz・Rmaxの違いと使い分け</a></li>
     <li><a href="#ra-by-method" class="hover:underline underline-offset-2">研磨工法と適した用途</a></li>
     <li><a href="#summary" class="hover:underline underline-offset-2">まとめ</a></li>
@@ -448,7 +449,7 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     </div>
 
     <h2 id="rmax">Rmaxとは</h2>
-    <p>Rmax（最大高さ）は、基準長さ内で測定した粗さ曲線の最大山高さと最大谷深さの和を示す指標です。JIS旧規格（JIS B 0601:1994以前）で広く使われていましたが、2001年の改正でJIS B 0601はISO規格に統合され、現在のJIS規格ではRz（最大高さ粗さ）がほぼ同等の概念として使われています。</p>
+    <p>Rmax（最大高さ）は、基準長さ内で測定した粗さ曲線の最大山高さと最大谷深さの和を示す指標です。1982年版のJIS B 0601で使われていた記号で、1994年の改正でRyに、2001年の改正でRz（最大高さ粗さ）に変わりました。今の規格にRmaxという記号はありませんが、古い図面には残っています。</p>
     <p><strong>Rz（JIS旧規格）との関係</strong>：旧JISのRz（十点平均粗さ）とRmaxは異なる指標でしたが、現行JISではRz（最大高さ粗さ）が設けられ、旧Rmaxに近い概念になりました。旧JISの十点平均粗さ（旧Rz）は現行JISでは「Rzjis」として区別されます。</p>
     <ul>
       <li><strong>旧JIS Rmax</strong>：基準長さ内の最大山高さ＋最大谷深さ（1区間の最大値）</li>
@@ -457,6 +458,30 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
     </ul>
     <div class="note">
       古い図面や仕様書には「Rmax」の記載が残っていることがあります。取引先・発注元の使用する規格（旧JIS/現行JIS/ISO）を確認した上で解釈することが重要です。わからない場合は、現場担当者や品質管理部門に確認してください。
+    </div>
+
+    <h2 id="old-drawing">図面にRmaxやRzがあるときの確認のしかた</h2>
+    <p>同じ「Rz」でも、図面が書かれた年代によって意味が違います。JIS B 0601の改正で、記号が次のように変わったためです。</p>
+    <table>
+      <tr><th>JISの年版</th><th>最大高さ</th><th>十点平均粗さ</th></tr>
+      <tr><td>1982年版</td><td>Rmax</td><td>Rz</td></tr>
+      <tr><td>1994年版</td><td>Ry</td><td>Rz</td></tr>
+      <tr><td>2001年版から</td><td>Rz</td><td>RzJIS（参考として残る）</td></tr>
+    </table>
+    <p>Rmaxと書かれた図面は古い規格をもとにしている可能性が高く、Rzと書かれた図面は、どちらの意味かを確かめる必要があります。研磨を頼む前に、次の3点を確認しておくと行き違いを防げます。</p>
+    <ul>
+      <li><strong>図面の年代と、もとにしている規格</strong>：図面の注記や作成日を見ます。分からないときは、図面を書いた部署や発注元に確かめます。</li>
+      <li><strong>粗さの指定がかかる範囲</strong>：全面なのか、相手の部品と触れる面だけなのかを確かめます。</li>
+      <li><strong>指定の目的</strong>：見た目のためか、すべりや密封のためかが分かると、仕上げ方を相談しやすくなります。</li>
+    </ul>
+
+    <div class="bg-white border border-accent/30 rounded-sm px-5 py-6 md:px-7 my-8">
+      <p class="font-semibold text-[17px] leading-[1.6] text-ink" style="margin-bottom:8px">粗さの指定がある部品の研磨をご検討中の方へ</p>
+      <p class="text-[15px] leading-[1.9]" style="margin-bottom:16px">図面か写真をお送りください。部品の素材・形・状態を見て、対応できるか確認します。試作品1個から、お見積もりは無料です。</p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="../../contact/" class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm font-semibold text-[15px] bg-accent hover:bg-accent-h transition-colors" style="color:#F4F2ED;text-decoration:none">図面・写真で相談する →</a>
+        <a href="../../polishing/prototype/" class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm font-semibold text-[15px] border border-accent hover:bg-paper-2 transition-colors" style="color:#1B3A6B;text-decoration:none">試作品の研磨を見る</a>
+      </div>
     </div>
 
     <h2 id="comparison">Ra・Rz・Rmaxの違いと使い分け</h2>
