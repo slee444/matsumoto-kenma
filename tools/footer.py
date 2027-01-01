@@ -24,7 +24,8 @@ def render(pre):
     cols = [
         ('金属研磨', [('金属研磨技術の種類', 'polishing/'), ('バフ研磨', 'polishing/buff-polishing/'),
                      ('ベルト研磨', 'polishing/belt-polishing/'), ('ヘアライン仕上げ', 'polishing/hairline-finish/'),
-                     ('フレキ研磨', 'polishing/flexible-polishing/'), ('加工実績', '#works')]),
+                     ('フレキ研磨', 'polishing/flexible-polishing/'),
+                     ('試作品の研磨', 'polishing/prototype/'), ('加工実績', '#works')]),
         ('会社について', [('会社情報', 'company/'), ('アクセス', 'company/#access'), ('よくある質問', '#faq'),
                         ('お知らせ', 'news/'), ('コラム', 'column/')]),
     ]

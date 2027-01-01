@@ -126,7 +126,8 @@ def graph_for(rel, s, mods):
             {'@type': 'ListItem', 'position': i + 1, 'name': n, 'url': u} for i, (n, u) in enumerate(items)]}
     if parts == ('polishing',):
         subs = [('バフ研磨', 'buff-polishing'), ('ベルト研磨', 'belt-polishing'),
-                ('ヘアライン仕上げ', 'hairline-finish'), ('フレキ研磨', 'flexible-polishing')]
+                ('ヘアライン仕上げ', 'hairline-finish'), ('フレキ研磨', 'flexible-polishing'),
+                ('試作品の研磨', 'prototype')]
         page['mainEntity'] = {'@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': n, 'url': f'{BASE}/polishing/{u}/'}
             for i, (n, u) in enumerate(subs)]}

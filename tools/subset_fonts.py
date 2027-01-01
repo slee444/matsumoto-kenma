@@ -8,7 +8,7 @@ import glob, html, os, re, subprocess, sys, urllib.request
 
 SRC_URL = 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf'
 SRC = '/tmp/NotoSansJP-VF.ttf'
-WEIGHTS = [300, 400, 500, 600, 700]
+FEATURES = 'kern,palt,liga,calt,ccmp,locl,mark,mkmk,vert,vrt2'  # 使わない字形の切り替えは入れない
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def site_chars():
@@ -37,14 +37,11 @@ def main():
     uni = '/tmp/mk_unicodes.txt'
     open(uni, 'w').write('\n'.join('U+%04X' % c for c in sorted(cps)))
     print('characters:', len(cps))
-    for w in WEIGHTS:
-        inst = f'/tmp/NotoSansJP-{w}.ttf'
-        subprocess.run([sys.executable, '-m', 'fontTools.varLib.instancer', SRC, f'wght={w}',
-                        '--update-name-table', '-o', inst], check=True, capture_output=True)
-        out = os.path.join(ROOT, 'fonts', f'noto-sans-jp-{w}.woff2')
-        subprocess.run([sys.executable, '-m', 'fontTools.subset', inst, f'--unicodes-file={uni}',
-                        '--flavor=woff2', '--layout-features=*', f'--output-file={out}'], check=True)
-        print(w, os.path.getsize(out) // 1024, 'KB')
+    # 太さごとに分けず、可変フォント1つにまとめる（1ページで読み込む量が約4分の1になる）
+    out = os.path.join(ROOT, 'fonts', 'noto-sans-jp.woff2')
+    subprocess.run([sys.executable, '-m', 'fontTools.subset', SRC, f'--unicodes-file={uni}',
+                    '--flavor=woff2', f'--layout-features={FEATURES}', f'--output-file={out}'], check=True)
+    print(os.path.getsize(out) // 1024, 'KB')
 
 if __name__ == '__main__':
     main()
