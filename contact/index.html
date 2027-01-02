@@ -484,17 +484,37 @@ nav.fixed .font-serif.font-semibold,#mobileMenu .font-serif.font-semibold,footer
             </div>
           </div>
 
-          <!-- 希望納期 -->
+          <!-- 希望納期 / 使う日 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+            <div class="field">
+              <label for="deadline" class="block text-[15px] font-semibold text-ink mb-2">ご希望納期<span class="req">必須</span></label>
+              <select id="deadline" name="deadline" data-label="ご希望納期" required>
+                <option value="">選択してください</option>
+                <option>最短希望（3〜5営業日）</option>
+                <option>特急（5営業日）</option>
+                <option>通常（5〜7営業日）</option>
+                <option>余裕あり（2週間以上）</option>
+                <option>未定・相談したい</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="needBy" class="block text-[15px] font-semibold text-ink mb-2">必ず必要な日<span class="text-[13px] font-normal text-muted ml-2">任意</span></label>
+              <input type="text" id="needBy" name="needBy" data-label="必ず必要な日" placeholder="例：2月10日の展示会で使用"/>
+            </div>
+          </div>
+
+          <!-- 予算 -->
           <div class="field">
-            <label class="block text-[15px] font-semibold text-ink mb-2">ご希望納期<span class="text-[13px] font-normal text-muted ml-2">任意</span></label>
-            <select name="deadline" data-label="ご希望納期">
+            <label for="budget" class="block text-[15px] font-semibold text-ink mb-2">ご予算の目安（税別・合計）<span class="req">必須</span></label>
+            <select id="budget" name="budget" data-label="ご予算の目安（税別・合計）" required aria-describedby="budgetHelp">
               <option value="">選択してください</option>
-              <option>最短希望（3〜5営業日）</option>
-              <option>特急（5営業日）</option>
-              <option>通常（5〜7営業日）</option>
-              <option>余裕あり（2週間以上）</option>
-              <option>未定・相談したい</option>
+              <option>1万円未満</option>
+              <option>1万〜3万円</option>
+              <option>3万〜10万円</option>
+              <option>10万円以上</option>
+              <option>決まっていない・相談したい</option>
             </select>
+            <p id="budgetHelp" class="text-[14px] leading-[1.8] text-muted mt-2">1点だけでも準備の時間がかかるため、数量が少ないほど1点あたりの費用は高くなります。内容、納期、ご予算によっては、お受けできない場合があります。</p>
           </div>
 
           <!-- 内容 -->
